@@ -1,8 +1,11 @@
 # Vedanta
 
 Personal study notes and interactive cheat sheets on Advaita Vedanta.
-Plain English first, Sanskrit (IAST) second. Each topic is a map for
-Self-inquiry, not a claim about physical anatomy.
+Plain English first, Sanskrit (IAST) second.
+
+Sources only: stick to the texts named in each topic (for Sharira Traya:
+Taittiriya and Mandukya Upanishads, Tattvabodha, Vedantasara,
+Vivekachudamani). No science framing, comparisons or vocabulary.
 
 ## Topics
 
@@ -25,8 +28,8 @@ table above. Durable material only — no day-by-day logs.
 ## Conventions
 
 - IAST transliteration (Sthula, Sukshma, Karana — not "Sthool").
-- Where traditions differ (e.g. 17 vs 19 components of the subtle body,
-  chakra/dosha correspondences), say so and label which tradition.
+- Where the texts differ (e.g. 17 vs 19 components of the subtle body),
+  show both readings and name the text for each.
 - Cite primary sources where possible: Taittiriya Upanishad (koshas,
   elements), Mandukya Upanishad (states), Tattvabodha and Vedantasara
   (systematisation).
