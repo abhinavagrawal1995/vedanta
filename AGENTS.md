@@ -16,7 +16,11 @@ Personal Vedanta study notes + interactive cheat sheets. Public repo, GitHub Pag
   categories not covered yet (e.g. koshas, doshas). Logical ordering:
   gross -> subtle -> karana, senses inside subtle after tanmatras.
 - Page style: visuals first, no paragraphs, small 1-2 line
-  descriptions, tiny source tags. Detail lives in notes.md.
+  descriptions, one sources line at the bottom. Bare minimum on
+  the page = what is in the class-note images + only the context
+  needed to understand it. Sanskrit only where the name is
+  important; no repeated Sanskrit or decorative Devanagari.
+  Detail lives in notes.md.
 - Stick to the named texts only. No science framing, comparisons,
   disclaimers or modern physiology vocabulary. No cross-tradition
   extras (chakra/bija, Ayurveda doshas) unless the topic's texts
