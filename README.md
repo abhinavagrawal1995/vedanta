@@ -35,4 +35,6 @@ table above. Durable material only — no day-by-day logs.
   differing from texts gets a correction chip, not doctrine status.
 - Page categories only as covered in class notes; ordering
   gross -> subtle -> karana. Visuals first, no paragraphs, small
-  1-2 line descriptions, tiny source tags.
+  1-2 line descriptions, one sources line. Bare minimum on the
+  page = class-note images + needed context only; Sanskrit only
+  where the name is important.
