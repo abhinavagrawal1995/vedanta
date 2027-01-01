@@ -12,7 +12,10 @@ from: [source-tree.html](source-tree.html)
 > Always fact-check against the correct named texts; class wording
 > differing from texts is flagged, never presented as doctrine.
 > Ordering gross -> subtle -> karana; visuals first, no paragraphs
-> on the page, 1-2 line descriptions.
+> on the page, 1-2 line descriptions. Bare minimum on the page =
+> what is in the class-note images + only the context needed to
+> understand it; Sanskrit only where the name is important. Fuller
+> detail (element inclusion, etc.) stays in this file, not the page.
 
 Sources only: Taittiriya Upanishad, Mandukya Upanishad, Tattvabodha,
 Vedantasara, Vivekachudamani. One dedicated section per category, matching
