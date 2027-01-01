@@ -218,3 +218,44 @@ Counts and pairings are teaching conventions (prakriya).
 - Tattvabodha (three bodies, 17, six modifications, guna aspects)
 - Vedantasara 57–59, 61–70, 77–89, 99–103
 - Vivekachudamani (kosha viveka)
+
+## Class notes — Dec 31
+
+Transcription of handwritten "Intro Class" notes (photos not in repo):
+
+- "We are the soul, not just the body. Body is just the vessel. Because
+  of the soul, the body has importance."
+- 3 types of body: 1 Gross Body — physical. 2 Subtle — mind /
+  intelligence, which we cannot see. 3 Karan (कारण) — storehouse of
+  sanskar (samskara).
+- Gross Body — 5 parts: 1 Earth, 2 Water, 3 Fire — roop + heat,
+  4 Air — vayu, 5 Ether — sky, medium is words.
+- Working senses: 1 Hand, 2 Feet, 3 eyes, 4 Voice,
+  5 Evacuation/Reproduction.
+- Knowledge acquiring senses: 1 Mouth, 2 Eyes, 3 Skin–Touch, 4 Nose,
+  5 Ears.
+- Subtle Body branches: 5 tanmatra — words, touch, roop, raas/taste,
+  smell; 4 antahkarana (अन्तःकरण) — mind, intelligence, chitta (चित्त)
+  –memory, false ego.
+- Next page start: 3) कारण शरीर Karana sharira -> "Why have you taken
+  birth" ->
+
+Class terms used as labels on the page: working senses = karmendriya,
+knowledge-acquiring senses = jnanendriya, storehouse of samskara
+(karana), vessel, false ego = ahamkara, roop = rupa, raas = rasa,
+ether/sky medium of words = akasha/shabda, soul = atman. Note: the
+texts teach atman as witness/Self, not a separate soul inside a vessel;
+"vessel/soul" is kept as class wording only.
+
+### Fact-check flags
+
+- "Eyes" under working senses and "Mouth" under knowledge senses appear
+  swapped/misheard. Per Tattvabodha/Vedantasara: eyes (chakshu) =
+  jnanendriya for rupa; tongue (rasana) = jnanendriya for rasa;
+  voice/speech (vak, seat mouth) = karmendriya.
+- Working five = vak, pani, pada, payu, upastha. Evacuation (payu) and
+  reproduction (upastha) are two separate karmendriyas, not one combined
+  item; the class list merges them, which is how eyes fit in.
+- Fire = roop + heat: rupa is its tanmatra/quality, heat its nature —
+  fine as a label.
+- "Why have you taken birth?" added as causal-body inquiry question.
