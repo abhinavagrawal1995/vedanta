@@ -73,13 +73,7 @@ Jala/Apas -> Prithvi. Dissolution is the reverse.
 | Jala / Apas (water) | Cohesion, fluidity | Rasa (taste) | 4 | Tongue | Genitals | Blood, lymph, saliva, sweat |
 | Prithvi (earth) | Solidity, support | Gandha (smell) | 5 | Nose | Anus | Bones, teeth, muscle, skin |
 
-Pairings vary slightly by manual. This is a classical, phenomenological
-taxonomy of how matter is experienced — not modern chemistry.
-
-Cross-tradition extras (not core Sharira Traya): chakra/bija —
-Muladhara-Lam-Prithvi, Svadhisthana-Vam-Jala, Manipura-Ram-Agni,
-Anahata-Yam-Vayu, Vishuddha-Ham-Akasha. Ayurveda doshas — Vata =
-Vayu+Akasha, Pitta = Agni+Jala, Kapha = Prithvi+Jala.
+Pairings vary slightly by manual.
 
 ## Panchikarana (grossification)
 
@@ -110,8 +104,8 @@ not travelling somewhere.
 
 ## Caveats
 
-Schools differ: Samkhya has linga-sharira without a causal body; Tantra
-and Yoga add their own layers and correspondences. Spellings follow IAST.
+Spellings follow IAST. Where the listed texts differ (17 vs 19,
+Anandamaya mapping), both readings are shown.
 
 ## Sources
 
