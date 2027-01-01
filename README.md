@@ -11,7 +11,7 @@ Vivekachudamani). No science framing, comparisons or vocabulary.
 
 | Topic | Notes | Interactive |
 |---|---|---|
-| Sharira Traya — the three bodies, five sheaths, five elements | [notes](topics/sharira-traya/notes.md) | [cheat sheet](topics/sharira-traya/index.html) |
+| Sharira Traya — soul/vessel, three bodies, five elements, senses, antahkarana, karana (class-notes scope) | [notes](topics/sharira-traya/notes.md) | [cheat sheet](topics/sharira-traya/index.html) |
 
 ## How this repo is organised
 
@@ -30,6 +30,9 @@ table above. Durable material only — no day-by-day logs.
 - IAST transliteration (Sthula, Sukshma, Karana — not "Sthool").
 - Where the texts differ (e.g. 17 vs 19 components of the subtle body),
   show both readings and name the text for each.
-- Cite primary sources where possible: Taittiriya Upanishad (koshas,
-  elements), Mandukya Upanishad (states), Tattvabodha and Vedantasara
-  (systematisation).
+- Always fact-check against the correct named texts: Taittiriya,
+  Mandukya, Tattvabodha, Vedantasara, Vivekachudamani. Class wording
+  differing from texts gets a correction chip, not doctrine status.
+- Page categories only as covered in class notes; ordering
+  gross -> subtle -> karana. Visuals first, no paragraphs, small
+  1-2 line descriptions, tiny source tags.
