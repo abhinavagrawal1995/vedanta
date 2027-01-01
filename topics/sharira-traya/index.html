@@ -81,7 +81,7 @@ input{width:100%;padding:12px;border-radius:12px;border:1px solid var(--line);ba
 <text x="170" y="92" text-anchor="middle" font-weight="700">kāraṇa · causal</text>
 </svg>
 <div style="text-align:center"><span class="cross">body</span><span class="cross">breath</span><span class="cross">mind</span><span class="cross">intellect</span><span class="cross">bliss</span></div>
-<div class="cap" style="text-align:center">seen ≠ seer</div></div></section>
+<div class="cap" style="text-align:center">seen ≠ seer · body = vessel · soul = ātman</div></div></section>
 
 <section id="bodies"><h2>Three bodies <i>śarīra-traya</i></h2><div class="grid g3" id="bodyCards"></div></section>
 
@@ -136,8 +136,8 @@ input{width:100%;padding:12px;border-radius:12px;border:1px solid var(--line);ba
 <div class="cap">subtle agni = unmixed</div></div>
 </section>
 
-<section id="jnana"><h2>Sense-powers <i>jñānendriyas</i></h2><div class="grid g5" id="jnanaGrid"></div></section>
-<section id="karma"><h2>Action-powers <i>karmendriyas</i></h2><div class="grid g5" id="karmaGrid"></div></section>
+<section id="jnana"><h2>Knowledge senses <i>jñānendriyas</i></h2><div class="cap">class correction: eyes here · tongue = rasa</div><div class="grid g5" id="jnanaGrid"></div></section>
+<section id="karma"><h2>Working senses <i>karmendriyas</i></h2><div class="cap">class correction: voice/mouth here · pāyu ≠ upastha</div><div class="grid g5" id="karmaGrid"></div></section>
 
 <section id="prana"><h2>Vital currents <i>pañca-prāṇa</i></h2>
 <div class="card"><div class="lane" id="pranaLane"></div></div></section>
@@ -147,7 +147,7 @@ input{width:100%;padding:12px;border-radius:12px;border:1px solid var(--line);ba
 <div><div class="dev">मनस्</div><div class="big">manas</div><div class="cap">doubt · desire</div></div>
 <div><div class="dev">बुद्धि</div><div class="big">buddhi</div><div class="cap">decision</div></div>
 <div><div class="dev">चित्त</div><div class="big">citta</div><div class="cap">memory</div></div>
-<div><div class="dev">अहंकार</div><div class="big">ahaṃkāra</div><div class="cap">“I”-maker</div></div></div>
+<div><div class="dev">अहंकार</div><div class="big">ahaṃkāra</div><div class="cap">false ego · “I”-maker</div></div></div>
 <div class="card" style="text-align:center"><div class="toggle" style="justify-content:center"><button data-count="17" class="on">17 · Vedāntasāra</button><button data-count="19">19 · Māṇḍūkya</button></div>
 <div class="countdots" id="countDots"></div><div class="detail" id="countDetail"></div></div></section>
 
@@ -166,7 +166,7 @@ input{width:100%;padding:12px;border-radius:12px;border:1px solid var(--line);ba
 
 <section id="inquiry"><h2>Inquiry</h2><div class="grid g2">
 <div class="card qcard">Who sees the body?</div><div class="card qcard">Who knows dream?</div>
-<div class="card qcard">Who knows deep sleep?</div><div class="card qcard">What never changes?</div></div></section>
+<div class="card qcard">Who knows deep sleep?</div><div class="card qcard">What never changes?</div><div class="card qcard">Why have you taken birth?</div></div></section>
 
 <section id="quiz"><h2>Quiz</h2><div class="card"><div class="cap" id="quizMeta"></div><div class="big" id="quizQ"></div><div id="quizOpts"></div><div class="detail" id="quizDetail"></div><button id="quizNext" class="hide">Next →</button></div></section>
 
@@ -184,9 +184,9 @@ new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)$$("#nav a").for
 NAV.forEach(n=>{const el=document.getElementById(n[0]);new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)$$("#nav a").forEach(a=>a.classList.toggle("on",a.dataset.id===n[0]))}),{rootMargin:"-40% 0px -55%"}).observe(el)});
 
 const BODIES=[
-{n:"sthūla",en:"gross",c:"var(--g)",shape:'<rect x="25" y="18" width="50" height="64" rx="10" fill="#22c55e"/>',rows:[["made","pañcīkṛta elements"],["kośa","annamaya"],["state","jāgrat · A"],["experiencer","Viśva"],["cosmic","Virāṭ"],["death","falls"],["example","“knee hurts”"],["changes","6 · ṣaḍ-vikāra"]]},
-{n:"sūkṣma",en:"subtle",c:"var(--s)",shape:'<circle cx="50" cy="50" r="32" fill="none" stroke="#38bdf8" stroke-width="9"/><circle cx="50" cy="50" r="12" fill="#38bdf8"/>',rows:[["made","apañcīkṛta elements"],["kośa","prāṇa · mano · vijñāna"],["state","svapna · U"],["experiencer","Taijasa"],["cosmic","Hiraṇyagarbha"],["death","continues"],["example","“dreamed flying”"],["parts","17 / 19"]]},
-{n:"kāraṇa",en:"causal",c:"var(--c)",shape:'<ellipse cx="50" cy="55" rx="30" ry="22" fill="#c084fc"/><path d="M50 38 C50 24 62 20 72 12" stroke="#c084fc" stroke-width="6" fill="none" stroke-linecap="round"/>',rows:[["made","avidyā · seed"],["kośa","ānandamaya ≈"],["state","suṣupti · M"],["experiencer","Prājña"],["cosmic","Īśvara"],["death","continues"],["example","“slept, knew nothing”"],["ends","jñāna"]]}];
+{n:"sthūla",en:"gross",c:"var(--g)",shape:'<rect x="25" y="18" width="50" height="64" rx="10" fill="#22c55e"/>',rows:[["made","pañcīkṛta elements"],["kośa","annamaya"],["state","jāgrat · A"],["experiencer","Viśva"],["cosmic","Virāṭ"],["death","falls"],["example","“knee hurts”"],["class","physical · vessel"],["changes","6 · ṣaḍ-vikāra"]]},
+{n:"sūkṣma",en:"subtle",c:"var(--s)",shape:'<circle cx="50" cy="50" r="32" fill="none" stroke="#38bdf8" stroke-width="9"/><circle cx="50" cy="50" r="12" fill="#38bdf8"/>',rows:[["made","apañcīkṛta elements"],["kośa","prāṇa · mano · vijñāna"],["state","svapna · U"],["experiencer","Taijasa"],["cosmic","Hiraṇyagarbha"],["death","continues"],["example","“dreamed flying”"],["class","mind · intelligence · unseen"],["parts","17 / 19"]]},
+{n:"kāraṇa",en:"causal",c:"var(--c)",shape:'<ellipse cx="50" cy="55" rx="30" ry="22" fill="#c084fc"/><path d="M50 38 C50 24 62 20 72 12" stroke="#c084fc" stroke-width="6" fill="none" stroke-linecap="round"/>',rows:[["made","avidyā · seed"],["kośa","ānandamaya ≈"],["state","suṣupti · M"],["experiencer","Prājña"],["cosmic","Īśvara"],["death","continues"],["example","“slept, knew nothing”"],["class","storehouse of saṃskāra"],["ends","jñāna"]]}];
 $("#bodyCards").innerHTML=BODIES.map(b=>`<div class="card" style="border-top:6px solid ${b.c}"><svg viewBox="0 0 100 100" style="width:86px">${b.shape}</svg><div class="big" style="text-align:center">${b.n} <span style="color:var(--mut);font-size:.9rem">${b.en}</span></div>${b.rows.map(r=>`<div class="row"><b>${r[0]}</b><span>${r[1]}</span></div>`).join("")}</div>`).join("");
 
 const KOSHA=[["annamaya","food","gross","#14532d"],["prāṇamaya","prāṇa + action","subtle","#0c4a6e"],["manomaya","manas + senses","subtle","#155e75"],["vijñānamaya","buddhi + senses","subtle","#1e3a8a"],["ānandamaya","bliss ≈ causal","causal","#581c87"]];
@@ -196,9 +196,9 @@ $("#koshaDetail").textContent=KOSHA[i][0]+" → "+KOSHA[i][2]+" body";}
 kosha(0);
 
 const EL=[
-{id:"ak",n:"ākāśa",en:"space",dev:"आकाश",c:"#a78bfa",tan:"śabda · sound",jn:"śrotra · ear",ka:"vāk · speech",body:"cavities",world:"sky",glyph:'<circle cx="50" cy="50" r="34" fill="none" stroke="#a78bfa" stroke-width="7" stroke-dasharray="10 8"/>'},
+{id:"ak",n:"ākāśa",en:"space",dev:"आकाश",c:"#a78bfa",tan:"śabda · sound",jn:"śrotra · ear",ka:"vāk · speech",body:"cavities",world:"sky · medium of words",glyph:'<circle cx="50" cy="50" r="34" fill="none" stroke="#a78bfa" stroke-width="7" stroke-dasharray="10 8"/>'},
 {id:"va",n:"vāyu",en:"air",dev:"वायु",c:"#2dd4bf",tan:"sparśa · touch",jn:"tvak · skin",ka:"pāṇi · hands",body:"breath · movement",world:"wind",glyph:'<path d="M14 38 H66 a14 14 0 1 0-14-14 M14 58 H80 a12 12 0 1 1-12 12" stroke="#2dd4bf" stroke-width="7" fill="none" stroke-linecap="round"/>'},
-{id:"ag",n:"agni",en:"fire",dev:"अग्नि",c:"#fb923c",tan:"rūpa · form",jn:"cakṣu · eye",ka:"pāda · feet",body:"heat · jāṭharāgni",world:"sun · flame",glyph:'<path d="M50 8 C66 34 82 44 76 68 a27 27 0 1 1-52 0 C18 44 38 34 50 8Z" fill="#fb923c"/>'},
+{id:"ag",n:"agni",en:"fire",dev:"अग्नि",c:"#fb923c",tan:"rūpa · form",jn:"cakṣu · eye",ka:"pāda · feet",body:"rūpa + heat · jāṭharāgni",world:"sun · flame",glyph:'<path d="M50 8 C66 34 82 44 76 68 a27 27 0 1 1-52 0 C18 44 38 34 50 8Z" fill="#fb923c"/>'},
 {id:"ja",n:"jala",en:"water",dev:"जल",c:"#60a5fa",tan:"rasa · taste",jn:"rasanā · tongue",ka:"upastha · generation",body:"blood · fluids",world:"rain · rivers",glyph:'<path d="M50 8 C64 34 80 48 80 66 a30 30 0 1 1-60 0 C20 48 36 34 50 8Z" fill="#60a5fa"/>'},
 {id:"pr",n:"pṛthvī",en:"earth",dev:"पृथ्वी",c:"#a3e635",tan:"gandha · smell",jn:"ghrāṇa · nose",ka:"pāyu · excretion",body:"bone · muscle · skin",world:"land · food",glyph:'<rect x="16" y="34" width="68" height="42" rx="8" fill="#a3e635"/><path d="M16 52 H84" stroke="#365314" stroke-width="5"/>'}];
 const Q=["śabda","sparśa","rūpa","rasa","gandha"];
