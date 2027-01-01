@@ -3,6 +3,13 @@
 Interactive version: [index.html](index.html) · Original tree it was built
 from: [source-tree.html](source-tree.html)
 
+> **Scope:** the interactive page covers only the categories in the
+> Intro Class notes (Dec 31, 2026): soul/vessel, three bodies, gross
+> body, five elements, subtle body, tanmatras, knowledge senses,
+> working senses, antahkarana, karana sharira. Other topics (koshas,
+> states, pranas, doshas, etc.) are not covered yet and are not on the
+> page. This file keeps the fuller reference detail.
+
 Sources only: Taittiriya Upanishad, Mandukya Upanishad, Tattvabodha,
 Vedantasara, Vivekachudamani. One dedicated section per category, matching
 the interactive sheet.
