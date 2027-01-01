@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark"><link rel="icon" href="data:,">
+<title>Śarīra Traya — Interactive Cheat Sheet</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,650;8..60,700&family=Public+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:#f7f5ef;--surface:#fffdf8;--surface2:#efe9dc;--ink:#1c2321;--muted:#5d6a66;--line:#ddd5c4;--gross:#177a4c;--gross-bg:#e2f2e7;--subtle:#2563c9;--subtle-bg:#e3edfd;--causal:#7c3aed;--causal-bg:#efe7fd;--atman:#b45309;--atman-bg:#fdf0d5;--bad:#b42318;--good:#177a4c;--shadow:0 8px 28px rgba(60,50,20,.08)}
+@media(prefers-color-scheme:dark){:root{--bg:#101613;--surface:#18201c;--surface2:#212b26;--ink:#f0ede4;--muted:#a9b4ae;--line:#33413a;--gross:#4ade80;--gross-bg:#173324;--subtle:#7db3ff;--subtle-bg:#1a2c4a;--causal:#c4a5ff;--causal-bg:#2d2148;--atman:#fbbf24;--atman-bg:#3a2c10;--bad:#ff8a7a;--good:#4ade80;--shadow:none}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:"Public Sans",system-ui,sans-serif;line-height:1.55;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+button,input{font:inherit}button{min-height:40px;cursor:pointer}
+.wrap{max-width:980px;margin:0 auto;padding:20px 16px 64px}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;line-height:1.15;margin:0}
+h1{font-size:clamp(2rem,7vw,3.4rem);font-weight:650;letter-spacing:-.02em}
+h2{font-size:clamp(1.45rem,4.5vw,2rem);margin-bottom:6px}h3{font-size:1.15rem}
+p{margin:8px 0}.muted{color:var(--muted)}.small{font-size:.88rem}.dev{font-size:1.05em}
+.eyebrow{font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-size:.72rem;color:var(--atman)}
+.hero{padding:18px 0 8px}.thesis{font-family:"Source Serif 4",serif;font-size:clamp(1.3rem,4.6vw,1.8rem);line-height:1.3;background:var(--atman-bg);border:1px solid var(--line);border-radius:18px;padding:18px;margin:18px 0}
+.nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);padding:10px 0;border-bottom:1px solid var(--line);display:flex;gap:8px;flex-wrap:wrap}
+.nav a{color:var(--ink);text-decoration:none;border:1px solid var(--line);background:var(--surface);padding:9px 12px;border-radius:999px;font-size:.86rem;font-weight:650;min-height:40px;display:inline-flex;align-items:center}
+section{padding:34px 0 6px;scroll-margin-top:76px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}@media(min-width:760px){.grid3{grid-template-columns:repeat(3,1fr)}.grid2{grid-template-columns:repeat(2,1fr)}}
+.body-card{border-top:6px solid var(--c);text-align:left;width:100%;color:var(--ink)}
+.body-card .tag{color:var(--c);font-weight:800;text-transform:uppercase;letter-spacing:.08em;font-size:.72rem}
+.body-card h3{font-size:1.5rem;margin:4px 0}.example{font-style:italic;background:var(--surface2);border-radius:12px;padding:10px 12px}
+.detail{margin-top:14px}.kv{display:grid;gap:0}.kv div{display:grid;grid-template-columns:130px 1fr;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}@media(max-width:520px){.kv div{grid-template-columns:1fr;gap:2px}}
+.kv dt{font-weight:800;font-size:.82rem;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}.kv dd{margin:0}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}.chip{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:9px 14px;font-weight:700}.chip[aria-pressed="true"],.chip.active{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.layers{display:grid;gap:8px}.layer{width:100%;text-align:left;border:1px solid var(--line);border-radius:14px;padding:14px 16px;color:var(--ink);background:var(--surface);display:flex;justify-content:space-between;gap:12px;align-items:center}
+.layer[data-body="gross"]{background:var(--gross-bg)}.layer[data-body="subtle"]{background:var(--subtle-bg)}.layer[data-body="causal"]{background:var(--causal-bg)}
+.layer.sel{outline:3px solid var(--ink);outline-offset:1px}.layer b{font-size:1.02rem}.layer span{color:var(--muted);font-size:.88rem;text-align:right}
+.atman-core{text-align:center;background:var(--atman-bg);border:1.5px dashed var(--atman);border-radius:14px;padding:16px;font-family:"Source Serif 4",serif;font-size:1.2rem}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:4px 16px;margin:10px 0}summary{min-height:44px;display:flex;align-items:center;font-weight:750;cursor:pointer}
+.items{display:grid;gap:10px}@media(min-width:700px){.items{grid-template-columns:repeat(2,1fr)}}
+.item{background:var(--surface2);border-radius:12px;padding:12px}.item b{display:block}
+.count{font-family:"Source Serif 4",serif;font-size:3rem;line-height:1}
+.bar{display:flex;height:44px;border-radius:12px;overflow:hidden;border:1px solid var(--line);margin:12px 0}.bar div{display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.8rem;color:#fff;min-width:0;text-align:center;padding:2px}
+.stack{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}.q{padding:7px 11px;border-radius:999px;background:var(--subtle-bg);font-weight:700;font-size:.88rem}.q.off{opacity:.28;text-decoration:line-through}
+.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0}.flow span{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-weight:700}.flow i{color:var(--muted);font-style:normal}
+.strip{display:grid;gap:12px}@media(min-width:760px){.strip{grid-template-columns:repeat(3,1fr)}}
+.quiz-opt{display:block;width:100%;text-align:left;margin:8px 0;padding:13px 15px;border-radius:13px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-weight:600}
+.quiz-opt.correct{border-color:var(--good);background:var(--gross-bg)}.quiz-opt.wrong{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 12%,var(--surface))}
+.btn{background:var(--ink);color:var(--bg);border:1px solid var(--ink);border-radius:999px;padding:10px 18px;font-weight:800}.btn.ghost{background:var(--surface);color:var(--ink);border-color:var(--line)}
+.term{background:none;border:none;border-bottom:1.5px dotted var(--atman);color:inherit;padding:2px 1px;min-height:32px;font-weight:700}
+input[type=search]{width:100%;padding:13px 15px;border-radius:13px;border:1px solid var(--line);background:var(--surface);color:var(--ink);min-height:48px}
+.gloss{display:grid;gap:8px;margin-top:12px}@media(min-width:700px){.gloss{grid-template-columns:repeat(2,1fr)}}
+.gloss article{background:var(--surface);border:1px solid var(--line);border-radius:13px;padding:13px}.gloss article.flash{outline:3px solid var(--atman)}
+a{color:var(--subtle)}ul{padding-left:20px}li{margin:5px 0}
+.note{border-left:4px solid var(--atman);background:var(--atman-bg);padding:12px 15px;border-radius:0 13px 13px 0;margin:14px 0}
+.six{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}@media(min-width:760px){.six{grid-template-columns:repeat(3,1fr)}}
+.six div{background:var(--gross-bg);border-radius:13px;padding:13px}.six b{display:block;font-family:"Source Serif 4",serif;font-size:1.1rem}
+.print-summary{display:none}.print-summary.show{display:block}
+@media print{.nav,.no-print{display:none!important}body{background:#fff;color:#000}.wrap{max-width:none}section{padding:14px 0}.card,details{box-shadow:none;break-inside:avoid}}
+:focus-visible{outline:3px solid var(--atman);outline-offset:2px}
+</style></head><body><main class="wrap">
+
+<header class="hero">
+<div class="eyebrow">Advaita Vedānta · शरीरत्रयम् Śarīra-traya</div>
+<h1>The three bodies,<br>on one cheat sheet.</h1>
+<p class="muted" style="max-width:640px">A map for Self-inquiry (<i>prakriyā</i>), not scientific anatomy. Plain English first, Sanskrit second. Tap anything to go deeper.</p>
+<div class="thesis">You are not any of the three bodies; <b>Ātman</b> <span class="dev">आत्मा</span> is the witness they appear to.</div>
+<p><button class="term" data-term="neti neti">Neti, neti</button> — “not this, not this.” Each body is <button class="term" data-term="anatman">anātman</button> (not-Self): seen, changing, therefore not the seer. The bodies are <button class="term" data-term="upadhi">upādhis</button> — limiting adjuncts, like a coloured glass making clear light look coloured. Ātman is <b>not a container</b> with bodies inside it; the bodies appear <i>to</i> awareness.</p>
+<div class="chips no-print"><button class="chip" id="expandAll">Expand all</button><button class="chip" id="collapseAll">Collapse all</button><button class="chip" id="togglePrint" aria-pressed="false">One-page summary</button><a class="chip" href="#quiz" style="text-decoration:none;color:inherit;display:inline-flex;align-items:center">Skip to quiz ↓</a></div>
+<div class="card print-summary" id="printSummary"><h3>One-page summary</h3>
+<p><b>Gross</b> (sthūla) = physical body · annamaya · waking · Viśva. <b>Subtle</b> (sūkṣma/liṅga) = senses, prāṇas, mind, intellect (17, or 19 counting antaḥkaraṇa as four) · prāṇamaya+manomaya+vijñānamaya · dream · Taijasa. <b>Causal</b> (kāraṇa) = avidyā + karmic seed · ≈ ānandamaya · deep sleep · Prājña. <b>Ātman</b> witnesses all three — Turīya, not a fourth state. Gross element = ½ itself + ⅛ of each other. Liberation = knowledge removing ignorance, not travel.</p></div>
+</header>
+
+<nav class="nav no-print" aria-label="Sections">
+<a href="#bodies">3 bodies</a><a href="#koshas">5 sheaths</a><a href="#subtle">17 vs 19</a><a href="#states">States</a><a href="#elements">5 elements</a><a href="#creation">Creation</a><a href="#causal">Causal</a><a href="#practice">Practice</a><a href="#quiz">Quiz</a><a href="#glossary">Glossary</a>
+</nav>
+
+<section id="bodies"><h2>1 · The three bodies at a glance</h2>
+<p class="muted">Tap a card for the full row: made of, sheath, state, experiencer, cosmic counterpart, death.</p>
+<div class="grid grid3" id="bodyCards"></div>
+<div class="card detail" id="bodyDetail" aria-live="polite"></div>
+<h3 style="margin-top:26px">The gross body changes six ways — ṣaḍ-vikāra <span class="dev">षड्विकार</span></h3>
+<p class="muted small">Whatever undergoes these cannot be the unchanging Self. That is the argument, in miniature.</p>
+<div class="six" id="six"></div>
+</section>
+
+<section id="koshas"><h2>2 · Five sheaths inside three bodies</h2>
+<p class="muted">Pañca-kośa <span class="dev">पञ्चकोश</span>, from the <i>Taittirīya Upaniṣad</i> (2.1–2.5). Tap a layer. Outermost → innermost:</p>
+<div class="layers" id="layers"></div>
+<div class="card detail" id="koshaDetail" aria-live="polite"></div>
+<div class="note"><b>≈, not =.</b> Ānandamaya ≈ kāraṇa is the conventional mapping, not a strict identity in every text. Likewise the sense-powers (<button class="term" data-term="jnanendriya">jñānendriyas</button>) are counted in <i>both</i> manomaya and vijñānamaya — by function (desiring vs knowing), not as two sets of organs. No double-counting.</div>
+</section>
+
+<section id="subtle"><h2>3 · Inside the subtle body: 17 or 19?</h2>
+<p>Both counts describe the same equipment. The difference is only how finely you split the inner instrument (<button class="term" data-term="antahkarana">antaḥkaraṇa</button>).</p>
+<div class="chips" role="group" aria-label="Count toggle">
+<button class="chip count-btn active" data-count="17" aria-pressed="true">17 · Tattvabodha / Vedāntasāra</button>
+<button class="chip count-btn" data-count="19" aria-pressed="false">19 · later / common</button></div>
+<div class="card"><div style="display:flex;gap:18px;align-items:center;flex-wrap:wrap"><div class="count" id="countNum">17</div><p id="countText" style="flex:1;min-width:220px;margin:0"></p></div></div>
+<div id="subtleGroups"></div>
+<div class="note"><b>Where do the <button class="term" data-term="tanmatra">tanmātras</button> fit?</b> They are the subtle <i>material</i> the subtle body is made from (unmixed elements, <i>apañcīkṛta bhūtas</i>) — not extra items in the 17 count. The tree you started from implied otherwise; this is the correction.</div>
+</section>
+
+<section id="states"><h2>4 · Three states + the witness</h2>
+<p class="muted">Avasthā-traya <span class="dev">अवस्थात्रय</span>, the <i>Māṇḍūkya Upaniṣad</i>’s analysis. “Predominant” body, not exclusive: the subtle body is also active in waking; the gross body lies dormant in dream.</p>
+<div class="chips" id="stateChips"></div>
+<div class="card" id="stateDetail" aria-live="polite"></div>
+</section>
+
+<section id="elements"><h2>5 · The five elements, in detail</h2>
+<p class="muted">Pañca-mahābhūta <span class="dev">पञ्चमहाभूत</span> — manifestation order (<i>Taittirīya</i> 2.1.1): from Ātman, space → air → fire → water → earth. Dissolution (<i>laya</i>) runs in reverse: earth → water → fire → air → space → cause → Self. Tap an element:</p>
+<div class="chips" id="elChips"></div>
+<div class="card" id="elDetail" aria-live="polite"></div>
+<p class="small muted">This is a classical, phenomenological taxonomy of how matter is <i>experienced</i> — solidity, fluidity, heat, motion, room — not the periodic table. Chakra/bīja and doṣa pairings below are later, cross-tradition extras, not core Śarīra-traya and not medical fact.</p>
+</section>
+
+<section id="creation"><h2>6 · How it all arises — and mixes</h2>
+<div class="flow"><span>Avidyā / Māyā</span><i>→</i><span>Tanmātras (5 sense-essences)</span><i>→</i><span>Unmixed elements</span><i>→</i><span style="background:var(--subtle-bg)">Subtle body</span></div>
+<div class="flow"><span>Unmixed elements</span><i>→ pañcīkaraṇa →</i><span>Gross elements</span><i>→</i><span style="background:var(--gross-bg)">Gross body &amp; world</span></div>
+<h3 style="margin-top:20px">Pañcīkaraṇa mixer <span class="dev">पञ्चीकरण</span></h3>
+<p class="muted">Each subtle element halves itself; one half stays, the other splits into four eighths given to the others. Result: every gross element = <b>½ itself + ⅛ of each other four</b> — named by its largest share. Pick one:</p>
+<div class="chips" id="mixChips"></div>
+<div class="card" id="mixDetail" aria-live="polite"></div>
+<h3 style="margin-top:24px">Element ↔ quality ↔ sense ↔ action</h3>
+<div id="mapTable"></div>
+<p class="small muted">Qualities are cumulative: each denser element carries all the subtler ones plus its own. Pairings vary slightly by manual.</p>
+</section>
+
+<section id="causal"><h2>7 · The causal body: the seed</h2>
+<div class="grid grid2">
+<div class="card"><h3>What’s in it</h3><ul>
+<li><b><button class="term" data-term="avidya">Avidyā / ajñāna</button></b> — not-knowing one’s true nature; the root.</li>
+<li><b><button class="term" data-term="samskara">Saṃskāras</button></b> — impressions left by experience.</li>
+<li><b><button class="term" data-term="vasana">Vāsanās</button></b> — latent tendencies/desires, the seed of the next sprouting.</li>
+<li><b>Ānandamaya</b>’s gradations: <i>priya</i> (joy at seeing the desired), <i>moda</i> (joy at possessing it), <i>pramoda</i> (joy in enjoying it).</li></ul></div>
+<div class="card"><h3>Why deep sleep feels blissful — yet ignorance remains</h3>
+<p>In deep sleep the mind’s agitation stops, so the bliss of the Self is reflected undisturbed: “I slept well.” But nothing was <i>known</i> — you also say “I knew nothing.” Rest is not realization; the seed is dormant, not destroyed. That is why you wake up the same person.</p></div>
+</div>
+<p><b>Analogies</b> (labelled as such): seed → sprout (causal → subtle/gross); ice / water / vapour (one substance, three densities); clothes you wear and change (bodies) vs the wearer.</p>
+<h3 style="margin-top:22px">Death &amp; liberation</h3>
+<div class="strip">
+<div class="card" style="border-top:6px solid var(--gross)"><h3>At death</h3><p>The gross body drops and returns to the elements.</p></div>
+<div class="card" style="border-top:6px solid var(--subtle)"><h3>What continues</h3><p>In this doctrine, subtle + causal continue — the <button class="term" data-term="jiva">jīva</button> transmigrates, carrying saṃskāras to a new gross body.</p></div>
+<div class="card" style="border-top:6px solid var(--atman)"><h3>Mokṣa</h3><p>Liberation is <b>knowledge removing avidyā</b>, not travelling somewhere. A <button class="term" data-term="jivanmukta">jīvanmukta</button> is liberated while the body still lives out its momentum.</p></div>
+</div></section>
+
+<section id="practice"><h2>8 · Use the map: three inquiries</h2>
+<div class="chips" id="inqChips"></div>
+<div class="card" id="inqDetail" aria-live="polite"></div>
+</section>
+
+<section id="quiz"><h2>9 · Quiz — check yourself</h2>
+<p class="muted">Twelve questions drawn from this sheet. Instant feedback.</p>
+<div class="card" id="quizCard"></div>
+</section>
+
+<section id="glossary"><h2>10 · Glossary</h2>
+<input type="search" id="glossSearch" placeholder="Search Sanskrit terms… (try: kosha, prana, turiya)" aria-label="Search glossary">
+<div class="gloss" id="glossList"></div>
+<p class="small muted" id="glossEmpty" hidden>No term matches. Try a shorter spelling without diacritics.</p>
+</section>
+
+<section id="sources"><h2>Sources &amp; caveats</h2>
+<div class="card"><h3>Primary texts behind the map</h3><ul>
+<li><i>Taittirīya Upaniṣad</i> 2.1–2.5 — the five “made-of” selves later called kośas; 2.1.1 — element sequence.</li>
+<li><i>Māṇḍūkya Upaniṣad</i> — waking, dream, deep sleep, Turīya; Om A-U-M + silence.</li>
+<li><i>Tattvabodha</i> (attrib. Śaṅkara) — crisp definitions of the three bodies; subtle body = 17.</li>
+<li><i>Vedāntasāra</i> of Sadānanda — kośa compositions, three powers (jñāna/icchā/kriyā), pañcīkaraṇa.</li>
+<li><i>Vivekacūḍāmaṇi</i> (attrib. Śaṅkara) — extended pañca-kośa discrimination, vv. ~149–215.</li></ul>
+<h3>Web sources actually used</h3><ul class="small">
+<li><a href="https://dharmawiki.org/index.php/Sharira_Traya_(%E0%A4%B6%E0%A4%B0%E0%A5%80%E0%A4%B0%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AF%E0%A4%AE%E0%A5%8D)" target="_blank" rel="noopener">Dharmawiki — Śarīra Traya</a> (Tattvabodha definitions, ṣaḍ-vikāra)</li>
+<li><a href="https://www.advaita.org.uk/discourses/bapat/bapat09" target="_blank" rel="noopener">Advaita.org.uk — Tattvabodha part 9</a> (17 components)</li>
+<li><a href="https://www.scriptle.org/t/vedantasara/4.89" target="_blank" rel="noopener">Scriptle — Vedāntasāra 4.89</a> (three sheaths, three powers) · <a href="https://www.scriptle.org/t/vedantasara/4.99" target="_blank" rel="noopener">4.99</a> (pañcīkaraṇa)</li>
+<li><a href="https://vedanta.guru/concepts/avastha-traya-the-three-states" target="_blank" rel="noopener">Vedanta.guru — Avasthā Traya</a> (Viśva/Taijasa/Prājña, Turīya)</li>
+<li><a href="https://yogide.com/meditation/koshas/" target="_blank" rel="noopener">Yogide — Five Koshas of the Taittirīya</a></li>
+<li><a href="https://www.sivanandaonline.org/?cmd=displaysection&amp;section_id=774" target="_blank" rel="noopener">Sivananda — Bases of Vedanta</a> (19 principles, kośa compositions, priya/moda/pramoda)</li>
+<li><a href="https://www.brahmajnyan.com/srishti/panchikarana.html" target="_blank" rel="noopener">Brahmajnyan — Pañcīkaraṇam</a> (fractions, cumulative qualities)</li>
+<li><a href="https://archive.org/stream/VIVEKACHUDAMANI_201512/Swami%20Madhavananda__Vivekashudamani_djvu.txt" target="_blank" rel="noopener">Vivekacūḍāmaṇi, trans. Madhavananda</a> (full text)</li></ul>
+<h3>Caveats</h3><ul class="small">
+<li>Schools differ: Sāṃkhya has a liṅga-śarīra without a separate causal body; Tantra/Yoga elaborate the subtle body differently (nāḍīs, cakras). This sheet follows Advaita manuals.</li>
+<li>Spellings: <i>sthūla</i>, not “sthool”; <i>sūkṣma</i>, <i>kāraṇa</i>. IAST diacritics mark long vowels and retroflexes.</li>
+<li>Counts (17/19), pairings, and kośa↔body mapping are teaching conventions (<i>prakriyā</i>) that vary slightly by text — the point they serve (you are not the bodies) does not.</li></ul></div>
+</section>
+</main>
+<script>
+var $=function(s){return document.querySelector(s)},$$=function(s){return Array.prototype.slice.call(document.querySelectorAll(s))};
+function esc(s){return s}
+/* ---------- bodies ---------- */
+var bodies=[
+{id:'gross',c:'var(--gross)',tag:'1 · Outermost',name:'Gross body',skt:'Sthūla śarīra',dev:'स्थूल शरीर',ex:'“My knee hurts.”',
+ rows:[['Made of','Five gross (mixed) elements — pañcīkṛta mahābhūtas; sustained by food'],['Sheath','Annamaya kośa (food sheath)'],['Predominant state','Waking — jāgrat'],['Experiencer','Viśva / Vaiśvānara — outward-facing'],['Cosmic counterpart','Virāṭ — the totality of gross bodies'],['At death','Drops; returns to the elements'],['Everyday sign','Hunger, ageing, injury — the six modifications below']]},
+{id:'subtle',c:'var(--subtle)',tag:'2 · Middle',name:'Subtle body',skt:'Sūkṣma / liṅga śarīra',dev:'सूक्ष्म / लिङ्ग शरीर',ex:'“I dreamed I flew.”',
+ rows:[['Made of','Unmixed elements (tanmātras) as 17 components: 5 sense-powers + 5 action-powers + 5 prāṇas + manas + buddhi'],['Sheaths','Prāṇamaya + manomaya + vijñānamaya'],['Predominant state','Dream — svapna (also fully active in waking)'],['Experiencer','Taijasa — “the luminous one”, inward-facing'],['Cosmic counterpart','Hiraṇyagarbha / Sūtrātman — the thread through all subtle bodies'],['At death','Continues with the causal body; carries karma onward'],['Everyday sign','Thoughts, moods, breath, habits — everything you experience but cannot point to']]},
+{id:'causal',c:'var(--causal)',tag:'3 · Innermost',name:'Causal body',skt:'Kāraṇa śarīra',dev:'कारण शरीर',ex:'“I slept well; I knew nothing.”',
+ rows:[['Made of','Avidyā (ignorance) in seed form, with saṃskāras/vāsanās unmanifest'],['Sheath','≈ Ānandamaya kośa (bliss sheath) — conventional mapping'],['Predominant state','Deep sleep — suṣupti'],['Experiencer','Prājña — undifferentiated'],['Cosmic counterpart','Īśvara — consciousness with Māyā as adjunct'],['At death','Continues until liberation; seed of future bodies'],['Everyday sign','Waking up the same person, with the same tendencies, after blank sleep']]}];
+$('#bodyCards').innerHTML=bodies.map(function(b,i){return '<button class="card body-card" data-i="'+i+'" style="--c:'+b.c+'" aria-pressed="'+(i===0)+'"><span class="tag">'+b.tag+'</span><h3>'+b.name+'</h3><div><i>'+b.skt+'</i> <span class="dev">'+b.dev+'</span></div><p class="example">'+b.ex+'</p><span class="small muted">Tap for full row ↓</span></button>'}).join('');
+function showBody(i){var b=bodies[i];$$('.body-card').forEach(function(el,j){el.setAttribute('aria-pressed',j===i);el.style.outline=j===i?'3px solid '+b.c:'none'});
+$('#bodyDetail').innerHTML='<h3 style="color:'+b.c+'">'+b.name+' · <i>'+b.skt+'</i> <span class="dev">'+b.dev+'</span></h3><dl class="kv">'+b.rows.map(function(r){return '<div><dt>'+r[0]+'</dt><dd>'+r[1]+'</dd></div>'}).join('')+'</dl>'}
+$$('.body-card').forEach(function(el){el.onclick=function(){showBody(+el.dataset.i)}});showBody(0);
+var six=[['asti','अस्ति','exists (in the womb / in potential)'],['jāyate','जायते','is born'],['vardhate','वर्धते','grows'],['vipariṇamate','विपरिणमते','matures / changes'],['apakṣīyate','अपक्षीयते','decays'],['vinaśyati','विनश्यति','dies']];
+$('#six').innerHTML=six.map(function(s,i){return '<div><span class="small muted">'+(i+1)+' of 6</span><b>'+s[0]+' <span class="dev">'+s[1]+'</span></b>'+s[2]+'</div>'}).join('');
+/* ---------- koshas ---------- */
+var koshas=[
+{name:'Annamaya',dev:'अन्नमय',en:'food sheath',body:'gross',bodyLabel:'= gross body',comp:'The physical body itself, built and maintained by food (anna).',power:'—',note:'Born, fed, ageing, dies. Seen — therefore not the seer.'},
+{name:'Prāṇamaya',dev:'प्राणमय',en:'vital sheath',body:'subtle',bodyLabel:'subtle body',comp:'5 prāṇas + 5 karmendriyas (action-powers).',power:'Kriyā-śakti — power of action; the “effect” (kārya) role.',note:'Breath and movement. It animates; it does not know.'},
+{name:'Manomaya',dev:'मनोमय',en:'mind sheath',body:'subtle',bodyLabel:'subtle body',comp:'Manas (mind) + 5 jñānendriyas (sense-powers).',power:'Icchā-śakti — power of desire; the “instrument” (karaṇa) role.',note:'Doubt, emotion, wanting. The same sense-powers appear in the next sheath — by function.'},
+{name:'Vijñānamaya',dev:'विज्ञानमय',en:'understanding sheath',body:'subtle',bodyLabel:'subtle body',comp:'Buddhi (intellect; + ahaṃkāra in some lists) + 5 jñānendriyas.',power:'Jñāna-śakti — power of knowing; the “agent” (kartṛ) role: “I decide, I do.”',note:'Discernment and agency — the closest thing to “me”, still an object of awareness.'},
+{name:'Ānandamaya',dev:'आनन्दमय',en:'bliss sheath',body:'causal',bodyLabel:'≈ causal body',comp:'Avidyā reflecting bliss; priya–moda–pramoda gradations.',power:'—',note:'Deep-sleep peace. Experienced, comes and goes — still not Ātman.'}];
+$('#layers').innerHTML=koshas.map(function(k,i){return '<button class="layer" data-body="'+k.body+'" data-i="'+i+'"><span style="text-align:left;color:inherit"><b>'+(i+1)+'. '+k.name+'</b> <span class="dev">'+k.dev+'</span><br><span>'+k.en+'</span></span><span>'+k.bodyLabel+'</span></button>'}).join('')+'<div class="atman-core">Ātman आत्मा — the witness, inside nothing, containing nothing</div>';
+function showKosha(i){var k=koshas[i];$$('.layer').forEach(function(el,j){el.classList.toggle('sel',j===i)});
+$('#koshaDetail').innerHTML='<h3>'+k.name+' kośa <span class="dev">'+k.dev+'</span> — '+k.en+'</h3><dl class="kv"><div><dt>Composed of</dt><dd>'+k.comp+'</dd></div><div><dt>Power / role</dt><dd>'+k.power+'</dd></div><div><dt>Body</dt><dd>'+k.bodyLabel+'</dd></div><div><dt>Neti-neti</dt><dd>'+k.note+'</dd></div></dl>'}
+$$('.layer').forEach(function(el){el.onclick=function(){showKosha(+el.dataset.i)}});showKosha(2);
+/* ---------- subtle groups ---------- */
+var groups=[
+{title:'5 Jñānendriyas — powers of perception',dev:'ज्ञानेन्द्रिय',items:[['Śrotra श्रोत्र','hearing','ears'],['Tvak त्वक्','touch','skin'],['Cakṣu चक्षु','sight','eyes'],['Rasana रसन','taste','tongue'],['Ghrāṇa घ्राण','smell','nose']]},
+{title:'5 Karmendriyas — powers of action',dev:'कर्मेन्द्रिय',items:[['Vāk वाक्','speech','mouth / vocal cords'],['Pāṇi पाणि','grasping','hands'],['Pāda पाद','locomotion','feet / legs'],['Pāyu पायु','excretion','excretory organs'],['Upastha उपस्थ','reproduction','genitals']]},
+{title:'5 Prāṇas — vital currents',dev:'प्राण',items:[['Prāṇa प्राण','intake, inhalation, heartbeat','chest'],['Apāna अपान','downward release, elimination','pelvic floor'],['Samāna समान','digestion, assimilation','navel'],['Udāna उदान','speech, effort, rising','throat / head'],['Vyāna व्यान','circulation, distribution','whole body']]},
+{title:'Antaḥkaraṇa — inner instrument',dev:'अन्तःकरण',items:[['Manas मनस्','doubting, desiring, oscillating (saṅkalpa–vikalpa)','—'],['Buddhi बुद्धि','deciding, discerning (niścaya)','—'],['Citta चित्त','memory, storehouse of saṃskāras','—'],['Ahaṃkāra अहंकार','“I-maker”: I, me, mine','—']]}];
+function renderGroups(count){
+$('#countNum').textContent=count;
+$('#countText').innerHTML=count===17?'<b>5 + 5 + 5 + manas + buddhi = 17.</b> Tattvabodha &amp; Vedāntasāra count the inner instrument as two functions. Citta and ahaṃkāra are folded into manas/buddhi.':'<b>5 + 5 + 5 + 4 = 19.</b> The inner instrument is split four ways (manas, buddhi, citta, ahaṃkāra) — matching the Māṇḍūkya’s “nineteen mouths” (ekonaviṃśati-mukha). Same body, finer bookkeeping.';
+$('#subtleGroups').innerHTML=groups.map(function(g,gi){
+ var items=g.items.filter(function(it,ii){return !(count===17&&gi===3&&ii>=2)});
+ var extra=(count===17&&gi===3)?'<p class="small muted">Citta &amp; ahaṃkāra: present, but counted within manas/buddhi in the 17 scheme. Switch to 19 to see them listed.</p>':'';
+ return '<details '+(gi===3?'open':'')+'><summary>'+g.title+' <span class="dev">&nbsp;'+g.dev+'</span>&nbsp;· '+items.length+'</summary><div class="items">'+items.map(function(it){return '<div class="item"><b>'+it[0]+'</b>'+it[1]+(it[2]!=='—'?'<br><span class="small muted">Physical seat: '+it[2]+'</span>':'')+'</div>'}).join('')+'</div>'+extra+'</details>'}).join('')}
+$$('.count-btn').forEach(function(b){b.onclick=function(){$$('.count-btn').forEach(function(x){x.classList.toggle('active',x===b);x.setAttribute('aria-pressed',x===b)});renderGroups(+b.dataset.count)}});
+renderGroups(17);
+/* ---------- states ---------- */
+var states=[
+{name:'Waking',skt:'Jāgrat',dev:'जाग्रत्',om:'A',dir:'Outward — senses meet a shared world of gross objects.',body:'Gross predominant; subtle fully active (you think while awake).',who:'Viśva / Vaiśvānara',sign:'“I see the tree.”'},
+{name:'Dream',skt:'Svapna',dev:'स्वप्न',om:'U',dir:'Inward — mind projects a world from saṃskāras; outer senses withdrawn.',body:'Subtle predominant; gross dormant in bed.',who:'Taijasa',sign:'“I dreamed I flew.”'},
+{name:'Deep sleep',skt:'Suṣupti',dev:'सुषुप्ति',om:'M',dir:'Undifferentiated — no objects, no dreamer/witness split experienced.',body:'Causal predominant; subtle resolved into seed.',who:'Prājña',sign:'“I slept well; I knew nothing.”'},
+{name:'The Fourth',skt:'Turīya',dev:'तुरीय',om:'silence after Om',dir:'Not a direction and not a fourth state alongside the others — the witness present in all three, untouched by them.',body:'None; bodies appear to it.',who:'Ātman itself',sign:'Who knows waking, dream, and deep sleep?'}];
+$('#stateChips').innerHTML=states.map(function(s,i){return '<button class="chip state-btn'+(i===0?' active':'')+'" data-i="'+i+'" aria-pressed="'+(i===0)+'">'+s.name+' · '+s.skt+'</button>'}).join('');
+function showState(i){var s=states[i];$$('.state-btn').forEach(function(b,j){b.classList.toggle('active',j===i);b.setAttribute('aria-pressed',j===i)});
+$('#stateDetail').innerHTML='<h3>'+s.name+' — <i>'+s.skt+'</i> <span class="dev">'+s.dev+'</span> <span class="muted small">· Om: '+s.om+'</span></h3><dl class="kv"><div><dt>Awareness</dt><dd>'+s.dir+'</dd></div><div><dt>Body</dt><dd>'+s.body+'</dd></div><div><dt>Experiencer</dt><dd>'+s.who+'</dd></div><div><dt>Report</dt><dd><i>'+s.sign+'</i></dd></div></dl>'}
+$$('.state-btn').forEach(function(b){b.onclick=function(){showState(+b.dataset.i)}});showState(0);
+/* ---------- elements ---------- */
+var elements=[
+{id:'akasha',name:'Ākāśa',dev:'आकाश',en:'Space',literal:'“that which shines / gives room”',principle:'Room, accommodation — the space things happen in.',tanmatra:'śabda (sound)',qualities:['śabda · sound'],jnana:'Śrotra (hearing) — seat: ears',karma:'Vāk — speech',body:'Cavities: mouth, nostrils, ear canals, chest, abdomen, pores — every hollow.',world:'Sky, open space.',spot:'Notice the space inside your mouth right now. It is observed — so it is not the observer.',extra:'Viśuddha cakra · bīja Haṃ',color:'#64748b'},
+{id:'vayu',name:'Vāyu',dev:'वायु',en:'Air',literal:'“that which blows / moves”',principle:'Motion — movement, pressure, flow.',tanmatra:'sparśa (touch)',qualities:['śabda · sound','sparśa · touch'],jnana:'Tvak (touch) — seat: skin',karma:'Pāṇi — hands',body:'Breath, circulation, nerve impulses, peristalsis — everything that moves within.',world:'Wind, weather, atmosphere in motion.',spot:'Feel one breath move. The movement is known; the knower does not move with it.',extra:'Anāhata cakra · bīja Yaṃ · doṣa: Vāta = Vāyu + Ākāśa',color:'#0e7490'},
+{id:'agni',name:'Agni / Tejas',dev:'अग्नि / तेजस्',en:'Fire',literal:'“that which leads upward / shines”',principle:'Heat, light, transformation.',tanmatra:'rūpa (form/colour)',qualities:['śabda · sound','sparśa · touch','rūpa · form'],jnana:'Cakṣu (sight) — seat: eyes',karma:'Pāda — feet',body:'Body heat, digestion and metabolism (jāṭharāgni), vision and light.',world:'Sun, fire, lightning.',spot:'Feel the warmth of your hands. Warmth is experienced; you are not the warmth.',extra:'Maṇipūra cakra · bīja Raṃ · doṣa: Pitta = Agni + Jala',color:'#c2410c'},
+{id:'jala',name:'Jala / Āpas',dev:'जल / आपस्',en:'Water',literal:'“that which flows / pervades”',principle:'Cohesion, fluidity — holding together by flowing.',tanmatra:'rasa (taste)',qualities:['śabda · sound','sparśa · touch','rūpa · form','rasa · taste'],jnana:'Rasana (taste) — seat: tongue',karma:'Upastha — genitals',body:'Blood, lymph, saliva, sweat, urine, semen/ova, hydration throughout.',world:'Rain, rivers, ocean.',spot:'Notice saliva in the mouth, moisture on the tongue. Fluidity is seen; the seer is not fluid.',extra:'Svādhiṣṭhāna cakra · bīja Vaṃ · doṣa: Kapha = Pṛthvī + Jala (Pitta also includes Jala)',color:'#2563c9'},
+{id:'prithvi',name:'Pṛthvī',dev:'पृथ्वी',en:'Earth',literal:'“the broad one”',principle:'Solidity, support — mass that bears weight.',tanmatra:'gandha (smell)',qualities:['śabda · sound','sparśa · touch','rūpa · form','rasa · taste','gandha · smell'],jnana:'Ghrāṇa (smell) — seat: nose',karma:'Pāyu — anus / excretion',body:'Bones, teeth, muscle, skin, hair and nails — your sheer mass.',world:'Land, mountains, plants and food.',spot:'Feel the solidity of your sitting bones on the chair. Solidity is observed — therefore not the observer.',extra:'Mūlādhāra cakra · bīja Laṃ · doṣa: Kapha = Pṛthvī + Jala',color:'#177a4c'}];
+var allQ=['śabda · sound','sparśa · touch','rūpa · form','rasa · taste','gandha · smell'];
+$('#elChips').innerHTML=elements.map(function(e,i){return '<button class="chip el-btn'+(i===0?' active':'')+'" data-i="'+i+'" aria-pressed="'+(i===0)+'">'+(i+1)+' '+e.en+' · '+e.name+'</button>'}).join('');
+function showElement(i){var e=elements[i];$$('.el-btn').forEach(function(b,j){b.classList.toggle('active',j===i);b.setAttribute('aria-pressed',j===i)});
+$('#elDetail').innerHTML='<h3 style="color:'+e.color+'">'+e.en+' — <i>'+e.name+'</i> <span class="dev">'+e.dev+'</span></h3><p class="muted small">Literal: '+e.literal+'</p><p style="font-size:1.08rem"><b>'+e.principle+'</b></p>'
++'<div class="small muted" style="font-weight:800;text-transform:uppercase;letter-spacing:.05em">Cumulative qualities · '+e.qualities.length+' of 5 · tanmātra: '+e.tanmatra+'</div><div class="stack">'+allQ.map(function(q){return '<span class="q'+(e.qualities.indexOf(q)>-1?'':' off')+'">'+q+'</span>'}).join('')+'</div>'
++'<dl class="kv"><div><dt>Sense-power</dt><dd>'+e.jnana+'</dd></div><div><dt>Action-power</dt><dd>'+e.karma+' <span class="muted small">(pairings vary slightly by manual)</span></dd></div>'
++'<div><dt>In your body</dt><dd>'+e.body+'</dd></div><div><dt>In the world</dt><dd>'+e.world+' <span class="muted small">(piṇḍa–brahmāṇḍa: body mirrors cosmos)</span></dd></div>'
++'<div><dt>Subtle vs gross</dt><dd>Unmixed (apañcīkṛta) '+e.name+' is subtle-body material; mixed (pañcīkṛta) it is ½ itself + ⅛ of each other. <button class="term" data-mix="'+i+'">Load its mix ↓</button></dd></div>'
++'<div><dt>Guṇa note</dt><dd class="small">Vedāntasāra scheme: the tamas aspect grossifies into elements; sattva parts form sense-powers &amp; antaḥkaraṇa, rajas parts form action-powers &amp; prāṇas.</dd></div>'
++'<div><dt>Cross-tradition extra</dt><dd class="small">'+e.extra+' <span class="muted">(later/other traditions — not core Śarīra-traya)</span></dd></div></dl>'
++'<div class="note"><b>Spot it now.</b> '+e.spot+'</div>';
+var mb=$('#elDetail [data-mix]');if(mb)mb.onclick=function(){showMix(i);document.getElementById('creation').scrollIntoView({behavior:'smooth'})}}
+$$('.el-btn').forEach(function(b){b.onclick=function(){showElement(+b.dataset.i)}});showElement(0);
+/* ---------- mixer + mapping ---------- */
+$('#mixChips').innerHTML=elements.map(function(e,i){return '<button class="chip mix-btn'+(i===4?' active':'')+'" data-i="'+i+'" aria-pressed="'+(i===4)+'">Gross '+e.en+'</button>'}).join('');
+function showMix(i){var e=elements[i];$$('.mix-btn').forEach(function(b,j){b.classList.toggle('active',j===i);b.setAttribute('aria-pressed',j===i)});
+var parts=[{e:e,frac:'½ · 50%',w:50}].concat(elements.filter(function(x){return x!==e}).map(function(x){return{e:x,frac:'⅛ · 12.5%',w:12.5}}));
+$('#mixDetail').innerHTML='<h3>Gross '+e.en+' ('+e.name+') = ½ '+e.name+' + ⅛ × 4</h3><div class="bar">'+parts.map(function(p){return '<div style="width:'+p.w+'%;background:'+p.e.color+'">'+p.e.en+'<br>'+p.frac+'</div>'}).join('')+'</div><p class="small muted">Named “'+e.en+'” by its largest share — yet it contains all five, which is why gross matter can be heard, felt, seen, tasted and smelled in varying degree.</p>'}
+$$('.mix-btn').forEach(function(b){b.onclick=function(){showMix(+b.dataset.i)}});showMix(4);
+$('#mapTable').innerHTML=elements.map(function(e){return '<details><summary><span style="color:'+e.color+'">●</span>&nbsp;'+e.en+' · '+e.name+' — '+e.tanmatra+'</summary><p class="small">'+e.qualities.length+' qualities: '+e.qualities.join(' + ')+'<br>Sense: '+e.jnana+'<br>Action: '+e.karma+'</p></details>'}).join('');
+/* ---------- inquiry ---------- */
+var inquiries=[
+{t:'Pañca-kośa viveka',q:'“Am I the food-body? The breath? The mood? The decision? The bliss of deep sleep?”',a:'Walk inward layer by layer. Each is observed and changes; each fails the test for “I”. What remains is not another layer — it is the witness of layers.'},
+{t:'Avasthā-traya analysis',q:'“Who knows waking, dream, and deep sleep?”',a:'The three states exclude each other, yet you report all three each morning. The constant across them cannot be any one of them. That constant is the pointer to Turīya.'},
+{t:'Dṛg–dṛśya (seer / seen)',q:'“Whatever I can point to — body, thought, feeling — is seen. Can the seer be seen?”',a:'Every candidate for “me” turns out to be an object in awareness. The inquiry does not produce the Self as an object; it removes misidentification.'},
+{t:'Spot the element',q:'“Solidity, fluidity, heat, motion, room — which am I?”',a:'Feel each in the body (see the element explorer). Each is experienced, so each is anātman. Neti, neti — until only the experiencer remains unnegated.'}];
+$('#inqChips').innerHTML=inquiries.map(function(x,i){return '<button class="chip inq-btn'+(i===0?' active':'')+'" data-i="'+i+'" aria-pressed="'+(i===0)+'">'+x.t+'</button>'}).join('');
+function showInq(i){var x=inquiries[i];$$('.inq-btn').forEach(function(b,j){b.classList.toggle('active',j===i);b.setAttribute('aria-pressed',j===i)});
+$('#inqDetail').innerHTML='<p style="font-family:\'Source Serif 4\',serif;font-size:1.25rem">'+x.q+'</p><p>'+x.a+'</p>'}
+$$('.inq-btn').forEach(function(b){b.onclick=function(){showInq(+b.dataset.i)}});showInq(0);
+/* ---------- quiz ---------- */
+var quiz=[
+{q:'“I dreamed I flew” — which body is predominant?',o:['Gross (sthūla)','Subtle (sūkṣma)','Causal (kāraṇa)','None — Ātman dreams'],a:1,why:'Dream is the subtle body projecting from saṃskāras while the gross body lies dormant. Experiencer: Taijasa.'},
+{q:'Which sheaths make up the subtle body?',o:['Annamaya only','Ānandamaya only','Prāṇamaya + manomaya + vijñānamaya','All five'],a:2,why:'Vital + mind + understanding sheaths together are the sūkṣma śarīra (Vedāntasāra 4.89).'},
+{q:'In the 17-count, the subtle body is…',o:['5 senses + 5 actions + 5 prāṇas + manas + buddhi','5 elements + 5 tanmātras + 7 kośas','17 prāṇas','5 + 5 + 5 + citta + ahaṃkāra only'],a:0,why:'Tattvabodha: 5+5+5+1+1 = 17. Split antaḥkaraṇa four ways and you get 19.'},
+{q:'Manomaya kośa is composed of…',o:['5 prāṇas + 5 karmendriyas','Manas + 5 jñānendriyas','Buddhi alone','Food'],a:1,why:'Mind + sense-powers, with icchā-śakti (desire). Prāṇas + action-powers = prāṇamaya.'},
+{q:'Gross earth (pañcīkaraṇa) contains…',o:['100% subtle earth','½ earth + ⅛ each of space, air, fire, water','⅕ of each element','½ earth + ½ water'],a:1,why:'Every gross element is half itself plus an eighth of each other four — named by the largest share.'},
+{q:'Which element carries all five qualities (sound → smell)?',o:['Ākāśa','Vāyu','Agni','Pṛthvī'],a:3,why:'Qualities are cumulative: earth adds gandha (smell) to sound, touch, form and taste.'},
+{q:'Fire (Agni) pairs with which sense and action?',o:['Ear – speech','Eye – feet','Tongue – genitals','Nose – anus'],a:1,why:'Agni–rūpa–cakṣu (eye)–pāda (feet). Pairings vary slightly by manual.'},
+{q:'“I slept well; I knew nothing” points to…',o:['Waking, Viśva','Dream, Taijasa','Deep sleep, Prājña — causal body','Liberation'],a:2,why:'Blissful rest with ignorance intact: ānandamaya ≈ kāraṇa. Rest is not realization.'},
+{q:'Turīya is…',o:['A fourth state you enter after deep sleep','A deeper kind of dream','Not a state among states — the witness present in all three','The bliss sheath'],a:2,why:'The Māṇḍūkya trap: Turīya is the constant awareness in which waking, dream and sleep appear.'},
+{q:'At death, in this doctrine…',o:['Everything ends','Gross drops; subtle + causal continue','Only the gross body continues','Ātman travels to a new body'],a:1,why:'The jīva (subtle+causal) transmigrates. Ātman, being unchanging, goes nowhere.'},
+{q:'Mokṣa (liberation) is…',o:['Travelling to a higher world','Perfecting the subtle body','Knowledge removing avidyā','Deep sleep without waking'],a:2,why:'Bondage was misidentification; knowledge, not motion, ends it. Hence jīvanmukta — liberated while living.'},
+{q:'The tanmātras are…',o:['Extra items making the subtle body 22','The subtle material the subtle body is made from','Five kinds of prāṇa','Chakras'],a:1,why:'Unmixed element-essences (śabda…gandha) are the material, not part of the 17 count.'}];
+var qi=0,score=0,answered=false;
+function renderQuiz(){
+ if(qi>=quiz.length){$('#quizCard').innerHTML='<h3>Score: '+score+' / '+quiz.length+'</h3><p>'+(score===quiz.length?'Flawless — now the real question: who knows the score?':score>=9?'Strong. Revisit the ones you missed above.':score>=6?'Good start — tap through the sections and retry.':'The map is new; scroll up, tap around, and retry.')+'</p><button class="btn" id="quizRestart">Restart quiz</button>';
+  $('#quizRestart').onclick=function(){qi=0;score=0;renderQuiz()};return}
+ var item=quiz[qi];answered=false;
+ $('#quizCard').innerHTML='<div class="small muted">Question '+(qi+1)+' of '+quiz.length+' · score '+score+'</div><h3 style="margin:8px 0 12px">'+item.q+'</h3>'
+ +item.o.map(function(o,i){return '<button class="quiz-opt" data-i="'+i+'">'+o+'</button>'}).join('')
+ +'<div id="quizWhy" aria-live="polite"></div>';
+ $$('.quiz-opt').forEach(function(b){b.onclick=function(){if(answered)return;answered=true;var pick=+b.dataset.i,ok=pick===item.a;if(ok)score++;
+  $$('.quiz-opt').forEach(function(x,j){if(j===item.a)x.classList.add('correct');else if(j===pick)x.classList.add('wrong');x.disabled=true});
+  $('#quizWhy').innerHTML='<p><b>'+(ok?'Correct.':'Not quite.')+'</b> '+item.why+'</p><button class="btn" id="quizNext">'+(qi===quiz.length-1?'See score':'Next question')+'</button>';
+  $('#quizNext').onclick=function(){qi++;renderQuiz()}}})}
+renderQuiz();
+/* ---------- glossary ---------- */
+var gloss=[
+['Ātman','आत्मा','The Self; pure witnessing consciousness, identical with Brahman in Advaita.'],
+['Anātman','अनात्मा','Not-Self: anything seen/changing — all three bodies, all five sheaths.'],
+['Neti neti','नेति नेति','“Not this, not this” — negating every object as Self.'],
+['Upādhi','उपाधि','Limiting adjunct (e.g. body, mind) that makes the limitless appear limited.'],
+['Śarīra-traya','शरीरत्रय','The three bodies: gross, subtle, causal.'],
+['Sthūla śarīra','स्थूल शरीर','Gross/physical body of mixed elements.'],
+['Sūkṣma / liṅga śarīra','सूक्ष्म शरीर','Subtle body: senses, actions, prāṇas, mind, intellect.'],
+['Kāraṇa śarīra','कारण शरीर','Causal/seed body: avidyā + latent karma.'],
+['Pañca-kośa','पञ्चकोश','Five sheaths: annamaya, prāṇamaya, manomaya, vijñānamaya, ānandamaya.'],
+['Jñānendriya','ज्ञानेन्द्रिय','Sense-powers: hearing, touch, sight, taste, smell.'],
+['Karmendriya','कर्मेन्द्रिय','Action-powers: speech, grasping, locomotion, excretion, reproduction.'],
+['Prāṇa','प्राण','Vital current(s): prāṇa, apāna, samāna, udāna, vyāna.'],
+['Antaḥkaraṇa','अन्तःकरण','Inner instrument: manas, buddhi, citta, ahaṃkāra.'],
+['Manas','मनस्','Mind: doubting, desiring, oscillating.'],
+['Buddhi','बुद्धि','Intellect: discerning, deciding.'],
+['Citta','चित्त','Memory-storehouse of impressions.'],
+['Ahaṃkāra','अहंकार','Ego, the “I-maker”.'],
+['Tanmātra','तन्मात्र','Subtle sense-essence: śabda, sparśa, rūpa, rasa, gandha.'],
+['Mahābhūta','महाभूत','Great element: ākāśa, vāyu, agni, jala, pṛthvī.'],
+['Pañcīkaraṇa','पञ्चीकरण','Fivefold mixing: gross element = ½ itself + ⅛ of each other.'],
+['Avidyā / ajñāna','अविद्या','Ignorance of one’s true nature; root of the causal body.'],
+['Saṃskāra','संस्कार','Impression left by experience.'],
+['Vāsanā','वासना','Latent tendency/desire; karmic seed.'],
+['Avasthā-traya','अवस्थात्रय','Three states: waking, dream, deep sleep.'],
+['Jāgrat','जाग्रत्','Waking state; experiencer Viśva.'],
+['Svapna','स्वप्न','Dream state; experiencer Taijasa.'],
+['Suṣupti','सुषुप्ति','Deep sleep; experiencer Prājña.'],
+['Turīya','तुरीय','“The fourth” — witness of the three states, not a fourth state.'],
+['Jīva','जीव','Individual self as identified with subtle+causal bodies.'],
+['Mokṣa','मोक्ष','Liberation: knowledge removing avidyā.'],
+['Jīvanmukta','जीवनमुक्त','Liberated while the body still lives.'],
+['Prakriyā','प्रक्रिया','Teaching method/model used to point beyond itself.'],
+['Ṣaḍ-vikāra','षड्विकार','Six modifications of the gross body, existence to death.'],
+['Viveka','विवेक','Discrimination of Self from not-Self.']];
+function norm(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')}
+function renderGloss(filter){
+ var f=norm(filter||'');
+ var list=gloss.filter(function(g){return !f||norm(g[0]+' '+g[2]).indexOf(f)>-1});
+ $('#glossList').innerHTML=list.map(function(g){return '<article data-term="'+norm(g[0])+'"><b>'+g[0]+'</b> <span class="dev">'+g[1]+'</span><br><span class="small">'+g[2]+'</span></article>'}).join('');
+ $('#glossEmpty').hidden=list.length>0}
+renderGloss('');
+$('#glossSearch').addEventListener('input',function(){renderGloss(this.value)});
+document.addEventListener('click',function(e){
+ var t=e.target.closest?e.target.closest('[data-term]'):null;
+ if(!t||t.tagName==='ARTICLE')return;
+ var term=t.dataset.term;$('#glossSearch').value=term;renderGloss(term);
+ document.getElementById('glossary').scrollIntoView({behavior:'smooth'});
+ setTimeout(function(){var first=$('#glossList article');if(first)first.classList.add('flash')},450)});
+/* ---------- expand/collapse + summary ---------- */
+$('#expandAll').onclick=function(){$$('details').forEach(function(d){d.open=true})};
+$('#collapseAll').onclick=function(){$$('details').forEach(function(d){d.open=false})};
+$('#togglePrint').onclick=function(){var s=$('#printSummary');s.classList.toggle('show');this.setAttribute('aria-pressed',s.classList.contains('show'))};
+</script></body></html>
