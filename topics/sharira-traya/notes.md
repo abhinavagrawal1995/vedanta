@@ -3,114 +3,218 @@
 Interactive version: [index.html](index.html) · Original tree it was built
 from: [source-tree.html](source-tree.html)
 
-## Thesis
+Sources only: Taittiriya Upanishad, Mandukya Upanishad, Tattvabodha,
+Vedantasara, Vivekachudamani. One dedicated section per category, matching
+the interactive sheet.
+
+## 1. Overview — the thesis
 
 You are not any of the three bodies. Atman is the witness (sakshi) they
 appear to — not a container holding them. The bodies are upadhi (limiting
-adjuncts) and anatman (not-Self). The method is neti-neti: "not this, not
-this."
+adjuncts) and anatman (not-Self). Method: neti-neti, "not this, not this."
 
-## The three bodies
+Tattvabodha: Atman is distinct from gross, subtle and causal bodies,
+beyond the five sheaths, witness of the three states, of the nature of
+sat-cit-ananda.
+
+## 2. Three bodies (sharira-traya)
 
 | | Sthula (gross) | Sukshma / Linga (subtle) | Karana (causal) |
 |---|---|---|---|
-| Made of | Panchikrita (grossified) five elements | Apanchikrita (unmixed) five elements | Avidya (ignorance), seed form |
-| Kosha(s) | Annamaya | Pranamaya, Manomaya, Vijnanamaya | Anandamaya (approx. mapping) |
+| Made of | Panchikrita (mixed) five elements | Apanchikrita (unmixed) elements, 17 parts | Avidya, seed form |
+| Kosha(s) | Annamaya | Pranamaya, Manomaya, Vijnanamaya | Anandamaya (approx.) |
 | Predominant state | Jagrat (waking) | Svapna (dream) | Sushupti (deep sleep) |
 | Experiencer | Vishva / Vaishvanara | Taijasa | Prajna |
 | Cosmic counterpart | Virat | Hiranyagarbha / Sutratman | Ishvara |
 | Om | A | U | M (Turiya = silence) |
-| At death | Falls away | Continues with causal body | Continues until moksha |
-| Everyday example | "My knee hurts" | "I dreamed I flew" | "I slept well, knew nothing" |
+| At death | Falls away | Continues with causal | Continues until moksha |
+| Example | "My knee hurts" | "I dreamed I flew" | "I slept well, knew nothing" |
 
-States are predominant, not exclusive: the subtle body is also active in
-waking; the gross body is dormant in dream. Turiya is not a fourth state
-alongside the three — it is the witness present in all three.
-
-Gross body undergoes shad-vikara, six modifications: asti (exists),
+Gross body, shad-vikara (six modifications, Tattvabodha): asti (exists),
 jayate (is born), vardhate (grows), viparinamate (matures/changes),
 apakshiyate (decays), vinashyati (dies).
 
-## Five sheaths (Pancha Kosha, Taittiriya Upanishad)
+## 3. Five sheaths (pancha-kosha)
+
+Taittiriya Upanishad 2.1–2.5; Vedantasara 88–89.
 
 1. **Annamaya** — food sheath = gross body.
-2. **Pranamaya** — 5 pranas + 5 karmendriyas (kriya-shakti, power to act).
-3. **Manomaya** — manas + 5 jnanendriyas (iccha-shakti, desire/doubt).
-4. **Vijnanamaya** — buddhi (+ ahamkara in some lists) + 5 jnanendriyas
-   (jnana-shakti, knowing/agency). The jnanendriyas appear in both
-   Manomaya and Vijnanamaya, counted by function.
+2. **Pranamaya** — 5 pranas + 5 karmendriyas; kriya-shakti (action),
+   the "product" (karya) role.
+3. **Manomaya** — manas + 5 jnanendriyas; iccha-shakti (desire),
+   the "instrument" (karana) role.
+4. **Vijnanamaya** — buddhi + 5 jnanendriyas; jnana-shakti (knowing),
+   the "agent" (kartr) role. Ahamkara is included within buddhi
+   (Vedantasara 67). Jnanendriyas appear in both manomaya and
+   vijnanamaya, counted by function.
 5. **Anandamaya** — bliss sheath, conventionally mapped to the causal
-   body; the mapping is approximate, not a strict identity in every text.
+   body; approximate, not strict identity in every text.
 
-## Subtle body: 17 or 19?
+## 4. Three states + Turiya (avastha-traya)
 
-- **17** (Tattvabodha, Vedantasara): 5 jnanendriyas + 5 karmendriyas +
-  5 pranas + manas + buddhi.
-- **19** (later/common lists, Mandukya's "19 mouths"): same, with
-  antahkarana split into four — manas, buddhi, chitta, ahamkara.
+Mandukya Upanishad 3–7, 9–12. Predominant, not exclusive: subtle body is
+also active in waking; gross body is dormant in dream.
 
-Tanmatras / apanchikrita bhutas are the subtle material the subtle body
-is made *from*, not extra items in the 17 count.
+- **Jagrat** (waking), outward (bahihprajna), enjoyer of the gross,
+  seven limbs, nineteen mouths — Vishva/Vaishvanara — Om A.
+- **Svapna** (dream), inward (antahprajna), enjoyer of the subtle,
+  seven limbs, nineteen mouths — Taijasa — Om U.
+- **Sushupti** (deep sleep), undifferentiated (ekibhuta), mass of
+  cognition (prajnana-ghana), full of bliss — Prajna — Om M.
+- **Turiya** (the fourth): not inward, not outward, not both, not a
+  cognition-mass, not knowing, not non-knowing; tranquil, benign,
+  without a second (v.7). Not a fourth state alongside the others —
+  the witness present in all three. Silence after Om.
 
-Antahkarana functions: manas (doubt/desire, sankalpa-vikalpa), buddhi
-(decision, nishchaya), chitta (memory/samskara store), ahamkara
-("I-maker", ownership).
+## 5. Five elements (pancha-mahabhuta) — how they include each other
 
-Pancha pranas: prana (intake/breath, chest), apana (downward/elimination,
-pelvis), samana (digestion/assimilation, navel), udana (upward/speech,
-throat), vyana (pervading/circulation, whole body).
+Three distinct senses of inclusion; do not confuse them.
 
-## Five elements (Pancha Mahabhuta)
+### A. By origin (Taittiriya 2.1.1; Vedantasara 57)
 
-Manifestation order (Taittiriya 2.1.1): Akasha -> Vayu -> Agni/Tejas ->
-Jala/Apas -> Prithvi. Dissolution is the reverse.
+Akasha -> Vayu -> Agni -> Jala -> Prithvi; then plants, food, the person.
+Dissolution (laya) retraces in reverse: earth -> water -> fire -> air ->
+space -> cause -> Self. Arising from the previous element does not mean
+containing it as an ingredient.
 
-| Element | Principle | Tanmatra | Cumulative qualities | Jnanendriya | Karmendriya | In the body |
+### B. By cumulative manifested qualities (Vedantasara 103)
+
+| Element | Manifests | Count | New quality |
+|---|---|---|---|
+| Akasha (space) | shabda | 1 | shabda (sound) |
+| Vayu (air) | shabda, sparsha | 2 | sparsha (touch) |
+| Agni (fire) | shabda, sparsha, rupa | 3 | rupa (form) |
+| Jala (water) | shabda, sparsha, rupa, rasa | 4 | rasa (taste) |
+| Prithvi (earth) | shabda, sparsha, rupa, rasa, gandha | 5 | gandha (smell) |
+
+### C. By mixing — panchikarana (Vedantasara 99–102)
+
+Each subtle element halves; one half is kept, the other quartered and
+one eighth given to each other element. Every gross element contains
+all five subtle elements, named by predominance (vaisheshya, v.102).
+Subtle elements are unmixed (apanchikrita).
+
+Inclusion matrix — rows: gross element; columns: subtle element inside it.
+
+| Gross ↓ \ Subtle → | Akasha | Vayu | Agni | Jala | Prithvi |
+|---|---|---|---|---|---|
+| **Akasha** | **1/2** | 1/8 | 1/8 | 1/8 | 1/8 |
+| **Vayu** | 1/8 | **1/2** | 1/8 | 1/8 | 1/8 |
+| **Agni** | 1/8 | 1/8 | **1/2** | 1/8 | 1/8 |
+| **Jala** | 1/8 | 1/8 | 1/8 | **1/2** | 1/8 |
+| **Prithvi** | 1/8 | 1/8 | 1/8 | 1/8 | **1/2** |
+
+Waffle form: each gross element = 8 eighths = 4 squares of itself +
+1 square of each other. Bar form: 50% + 12.5% x 4.
+
+Worked example — "Fire is an element, but also has vayu?"
+Origin: vayor agnih, fire arises from air. Qualities: gross fire
+manifests touch (sparsha), vayu's quality, carried forward. Mixing:
+gross agni contains 1/8 subtle vayu literally. Subtle agni: unmixed,
+contains no vayu as ingredient.
+
+### Guna breakdown (Tattvabodha)
+
+| Element | Sattva aspect → | Rajas aspect → | Tamas aspect → |
+|---|---|---|---|
+| Akasha | Shrotra (hearing) | Vak (speech) | Gross space |
+| Vayu | Tvak (touch) | Pani (grasping) | Gross air |
+| Agni | Chakshu (sight) | Pada (locomotion) | Gross fire |
+| Jala | Rasana (taste) | Upastha (generation) | Gross water |
+| Prithvi | Ghrana (smell) | Payu (excretion) | Gross earth |
+| **All five together** | **Antahkarana** | **Pancha-prana** | **Gross bodies & world** |
+
+Note: Tattvabodha's Sanskrit gives water's rajas -> upastha and earth's
+rajas -> guda/payu; some English renderings swap these two. Checked
+against the Sanskrit.
+
+### Each element
+
+| Element | Principle | Tanmatra | Sense (seat) | Action | In the body | In the world |
 |---|---|---|---|---|---|---|
-| Akasha (space) | Room / accommodation | Shabda (sound) | 1 | Ear | Speech | Cavities: mouth, nostrils, chest, ear canal |
-| Vayu (air) | Motion | Sparsha (touch) | 2 | Skin | Hands | Breath, circulation, movement |
-| Agni / Tejas (fire) | Heat, light, transformation | Rupa (form) | 3 | Eye | Feet | Body heat, digestion, vision |
-| Jala / Apas (water) | Cohesion, fluidity | Rasa (taste) | 4 | Tongue | Genitals | Blood, lymph, saliva, sweat |
-| Prithvi (earth) | Solidity, support | Gandha (smell) | 5 | Nose | Anus | Bones, teeth, muscle, skin |
+| Akasha | Room | Shabda | Shrotra (ears) | Vak | Cavities | Sky, space |
+| Vayu | Motion | Sparsha | Tvak (skin) | Pani | Breath, movement | Wind |
+| Agni/Tejas | Heat, light | Rupa | Chakshu (eyes) | Pada | Heat, jatharagni, sight | Sun, fire, lightning |
+| Jala/Apas | Cohesion, fluidity | Rasa | Rasana (tongue) | Upastha | Fluids | Rain, rivers, ocean |
+| Prithvi | Solidity, support | Gandha | Ghrana (nose) | Payu | Bones, teeth, flesh, skin | Land, plants, food |
 
-Pairings vary slightly by manual.
+## 6. Jnanendriyas (sense-powers)
 
-## Panchikarana (grossification)
+Shrotra (hearing, shabda, ears), tvak (touch, sparsha, skin), chakshu
+(sight, rupa, eyes), rasana (taste, rasa, tongue), ghrana (smell,
+gandha, nose). From the sattva aspect of akasha, vayu, agni, jala,
+prithvi respectively (Tattvabodha; Vedantasara 63–64). The power is
+subtle; the organ is only its seat (golaka).
 
-Each subtle element splits: 1/2 stays itself, the other 1/2 divides into
-four 1/8 parts given to the other four elements. So every gross element
-is 1/2 itself + 1/8 of each other, named for the predominant half.
-Gross elements -> gross body and gross world.
+## 7. Karmendriyas (action-powers)
 
-Creation flow: avidya/maya -> tanmatras -> apanchikrita bhutas -> subtle
-body; panchikarana -> gross elements -> gross body.
+Vak (speech, from akasha), pani (grasping, vayu), pada (locomotion,
+agni), upastha (generation, jala), payu (excretion, prithvi). From the
+rajas aspect of each element (Tattvabodha). With the pranas they form
+pranamaya (Vedantasara 88).
 
-## Causal body, death, liberation
+## 8. Pancha-prana (vital currents)
 
-Karana sharira is the seed: avidya plus samskaras/vasanas (latent
-impressions and inclinations). Deep sleep feels blissful because mind and
-senses are resolved, yet ignorance remains — hence waking up unchanged.
-At death the gross body falls; subtle + causal continue (jiva
-transmigrates, in this doctrine). Moksha is knowledge removing avidya,
-not travelling somewhere.
+One prana, five movements, from the collective rajas aspect
+(Vedantasara 77–87): udana (upward, throat; speech, effort), prana
+(intake, chest / tip of nose), samana (equalising, navel; digestion),
+vyana (pervading, whole body), apana (downward, below navel;
+elimination).
 
-## Using the map
+## 9. Antahkarana (inner instrument) — and 17 vs 19
 
-- Pancha-kosha viveka: peel each sheath — observed, therefore not the
-  observer.
-- Avastha-traya analysis: who knows waking, dream and deep sleep?
-- Drig-drishya: seer vs seen, applied to body, breath, mind, intellect,
-  even bliss.
+One instrument, four names by function, from collective sattva:
+manas (doubt/desire, sankalpa-vikalpa), buddhi (decision, nishchaya),
+chitta (memory), ahamkara ("I-maker"). Vedantasara 65–70.
+
+- **17** (Tattvabodha; Vedantasara 61–62): 5 jnanendriyas +
+  5 karmendriyas + 5 pranas + manas + buddhi. Chitta included in
+  manas, ahamkara in buddhi (v.67).
+- **19**: antahkarana split four ways; matches Mandukya's "nineteen
+  mouths" (ekonavimshati-mukha, vv.3–4).
+
+## 10. Tanmatras (sense-essences)
+
+Shabda, sparsha, rupa, rasa, gandha — the five subtle elements
+themselves, each "that alone", unmixed (apanchikrita, Vedantasara
+57–59). Material the subtle body is made from, not extra items in
+the 17 count.
+
+## 11. Creation and dissolution
+
+Arising: Atman with maya/avidya -> 5 subtle elements -> subtle body
+(sattva/rajas aspects) and, via tamas + panchikarana, gross elements
+-> gross bodies and world. Dissolution retraces in reverse.
+Individual/total in parallel: Vishva–Virat, Taijasa–Hiranyagarbha,
+Prajna–Ishvara.
+
+## 12. Causal body, death, liberation
+
+Seed: avidya + samskaras (impressions) + vasanas (tendencies).
+Anandamaya gradations: priya, moda, pramoda. Deep sleep is blissful
+rest with ignorance intact — seed dormant, not destroyed. At death
+gross drops; subtle + causal continue (jiva transmigrates, in this
+doctrine). Moksha = knowledge removing avidya, not travel;
+jivanmukta = liberated while living.
+
+## 13. Inquiry
+
+- Pancha-kosha viveka: peel each sheath — observed, not observer.
+- Avastha-traya: who knows waking, dream, deep sleep?
+- Drig-drishya: seer vs seen.
+- Spot the element: solidity/fluidity/heat/motion/room — which am I?
+- Unmix the mixture: retrace panchikarana to the unmixed witness.
 
 ## Caveats
 
-Spellings follow IAST. Where the listed texts differ (17 vs 19,
-Anandamaya mapping), both readings are shown.
+Spellings follow IAST (sthula, not "sthool"). Where the listed texts
+differ (17 vs 19, anandamaya mapping), both readings are shown.
+Counts and pairings are teaching conventions (prakriya).
 
 ## Sources
 
-- Taittiriya Upanishad 2.1.1 (elements), ch. 2 (koshas)
-- Mandukya Upanishad (states, Turiya, 19 mouths)
-- Tattvabodha (three bodies, 17 components, six modifications)
-- Vedantasara of Sadananda (kosha compositions, panchikarana)
+- Taittiriya Upanishad 2.1.1 (elements), 2.1–2.5 (koshas)
+- Mandukya Upanishad 3–7, 9–12 (states, Turiya, 19 mouths, Om)
+- Tattvabodha (three bodies, 17, six modifications, guna aspects)
+- Vedantasara 57–59, 61–70, 77–89, 99–103
 - Vivekachudamani (kosha viveka)
