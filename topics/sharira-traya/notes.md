@@ -9,6 +9,10 @@ from: [source-tree.html](source-tree.html)
 > working senses, antahkarana, karana sharira. Other topics (koshas,
 > states, pranas, doshas, etc.) are not covered yet and are not on the
 > page. This file keeps the fuller reference detail.
+> Always fact-check against the correct named texts; class wording
+> differing from texts is flagged, never presented as doctrine.
+> Ordering gross -> subtle -> karana; visuals first, no paragraphs
+> on the page, 1-2 line descriptions.
 
 Sources only: Taittiriya Upanishad, Mandukya Upanishad, Tattvabodha,
 Vedantasara, Vivekachudamani. One dedicated section per category, matching
