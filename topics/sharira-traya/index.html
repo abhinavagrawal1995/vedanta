@@ -1,242 +1,173 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Śarīra Traya — visual cheat sheet</title>
+<title>Śarīra Traya — three bodies</title>
 <style>
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#0b1120;color:#f1f5f9;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
-:root{--g:#22c55e;--s:#38bdf8;--c:#c084fc;--a:#f59e0b;--card:#162033;--line:#2b3a55;--mut:#94a3b8;--ak:#a78bfa;--va:#2dd4bf;--ag:#fb923c;--ja:#60a5fa;--pr:#a3e635}
-header{padding:26px 16px 8px;max-width:860px;margin:auto}h1{font-size:2rem;line-height:1.05;margin:0}h1 span{color:var(--a)}
-.sub{color:var(--mut);margin-top:8px;font-size:.9rem}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:#0b1120;color:#f1f5f9;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+:root{--g:#22c55e;--s:#38bdf8;--c:#c084fc;--a:#f59e0b;--card:#162033;--line:#2b3a55;--mut:#94a3b8}
+header{padding:26px 16px 6px;max-width:860px;margin:auto}
+h1{font-size:2rem;line-height:1.05;margin:0}h1 span{color:var(--a)}
 nav{position:sticky;top:0;z-index:20;background:rgba(11,17,32,.96);display:flex;gap:6px;overflow-x:auto;padding:10px 12px;border-bottom:1px solid var(--line);scrollbar-width:none}
 nav a{flex:0 0 auto;color:#cbd5e1;text-decoration:none;background:var(--card);border:1px solid var(--line);padding:6px 10px;border-radius:999px;font-size:.8rem}
 nav a.on{border-color:var(--a);color:#fff}
-main{max-width:860px;margin:auto;padding:0 14px 60px}
-section{padding:30px 0 8px;scroll-margin-top:58px}
+main{max-width:860px;margin:auto;padding:0 14px 54px}
+section{padding:28px 0 6px;scroll-margin-top:58px}
 h2{font-size:1.35rem;margin:0 0 4px}h2 i{color:var(--mut);font-size:.95rem;font-weight:500}
-.cap{color:var(--mut);font-size:.82rem;margin:6px 0 12px}
-.srctag{display:inline-block;color:#fde68a;border:1px solid #713f12;background:#29200d;border-radius:999px;padding:2px 8px;font-size:.72rem;margin:0 0 10px}
-.fix{color:#fda4af;font-size:.78rem;margin:6px 0}
-.desc{color:#aebdd2;font-size:.86rem;line-height:1.35;margin:2px 0 12px;max-width:640px}
-.card .desc,.iconcard .desc{font-size:.8rem;margin:4px 0 8px}
-.layer .desc{color:#cbd5e1;font-size:.76rem;margin:2px 0 0}
+.desc{color:#aebdd2;font-size:.88rem;line-height:1.35;margin:2px 0 12px;max-width:640px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin:12px 0}
-.grid{display:grid;gap:10px}.g3{grid-template-columns:repeat(3,1fr)}.g2{grid-template-columns:repeat(2,1fr)}.g5{grid-template-columns:repeat(5,1fr)}
+.grid{display:grid;gap:10px}.g3{grid-template-columns:repeat(3,1fr)}.g5{grid-template-columns:repeat(5,1fr)}.g2{grid-template-columns:repeat(2,1fr)}
 @media(max-width:640px){.g3{grid-template-columns:1fr}.g5{grid-template-columns:repeat(2,1fr)}}
-.chip{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:4px 9px;margin:3px;font-size:.8rem;background:#0f172a}
-button{font:inherit;color:#e2e8f0;background:#0f172a;border:1px solid var(--line);border-radius:999px;padding:7px 12px;cursor:pointer}
-button.on{border-color:var(--a);color:#fff;background:#29200d}
-.row{display:flex;justify-content:space-between;gap:10px;padding:6px 0;border-top:1px solid #22304d;font-size:.88rem}
-.row b{color:var(--mut);font-weight:500}.row span{text-align:right}
-.big{font-size:1.25rem;font-weight:750}.dev{font-size:1.5rem}
-.dot{width:11px;height:11px;border-radius:50%;display:inline-block;vertical-align:-1px;margin-right:6px}
+.chip{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:4px 9px;margin:3px;font-size:.82rem;background:#0f172a}
+.fix{color:#fda4af;font-size:.78rem;margin:8px 0;text-align:center}
+.cap{color:var(--mut);font-size:.84rem;text-align:center}
+.big{font-size:1.18rem;font-weight:750}
 svg{max-width:100%;height:auto;display:block;margin:auto}
 text{fill:#e2e8f0;font-family:inherit}
-.cross{position:relative;display:inline-block;margin:4px;padding:6px 10px;border:1px solid var(--line);border-radius:10px;color:#cbd5e1}
-.cross:after{content:"";position:absolute;left:4px;right:4px;top:50%;height:2px;background:#f87171;transform:rotate(-7deg)}
-.layer{border-radius:14px;padding:12px;margin:6px;cursor:pointer;border:2px solid transparent;text-align:center}
-.layer.on{border-color:#fff}
-.chain{display:flex;align-items:center;gap:5px;flex-wrap:wrap;justify-content:center}
-.node{border:2px solid;border-radius:12px;padding:9px 10px;font-weight:700;background:#0f172a;cursor:pointer}
-.node.dim{opacity:.28}.arr{color:var(--mut);font-size:1.1rem}
-.step{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;align-items:end;margin-top:12px}
-.stair{border-radius:10px 10px 0 0;padding:8px 5px;text-align:center;cursor:pointer;color:#0b1120;font-weight:700;font-size:.78rem}
-.qchip{display:block;background:rgba(255,255,255,.75);border-radius:6px;margin:4px 0;padding:2px;font-weight:600}
-.qchip.new{outline:2px solid #0b1120}
-.toggle{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
-.waffles{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}@media(max-width:640px){.waffles{grid-template-columns:repeat(2,1fr)}}
-.waffle{cursor:pointer;text-align:center;font-size:.8rem}.squares{display:grid;grid-template-columns:repeat(4,1fr);gap:3px;margin:7px 0}
-.sq{aspect-ratio:1;border-radius:4px;cursor:pointer}
-table{width:100%;border-collapse:separate;border-spacing:4px;font-size:.82rem}
-td,th{padding:8px 4px;text-align:center;border-radius:8px;background:#0f172a}
-td{cursor:pointer}td.diag{font-weight:800;font-size:1rem}td.sel,th.sel{outline:2px solid #fff}
-.bar{display:grid;grid-template-columns:74px 1fr;gap:8px;align-items:center;margin:8px 0;font-size:.82rem}
-.track{display:flex;height:26px;border-radius:8px;overflow:hidden}.seg{cursor:pointer}
-.detail{min-height:28px;text-align:center;color:#fde68a;font-weight:650;margin:10px 0}
-.guna{display:grid;grid-template-columns:74px 1fr 1fr 1fr;gap:5px;font-size:.78rem}
-.guna div{background:#0f172a;border-radius:9px;padding:8px 5px;text-align:center;cursor:pointer}
-.guna .hd{font-weight:800}.guna .el{font-weight:800;cursor:default}
-.iconcard{text-align:center;padding:14px 8px}.iconcard svg{width:52px;height:52px}
-.lane{position:relative;max-width:360px;margin:auto}
-.zone{margin:6px 0;border-radius:12px;padding:10px 14px;display:flex;justify-content:space-between;align-items:center;color:#0b1120;font-weight:700}
-.quad{display:grid;grid-template-columns:1fr 1fr;gap:8px}.quad>div{border-radius:14px;padding:20px 10px;text-align:center;background:#0f172a;border:1px solid var(--line)}
-.countdots{line-height:1.5;word-break:break-all;text-align:center;font-size:1.05rem}
 .flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:center;text-align:center}
-.qcard{font-size:1.08rem;font-weight:700;text-align:center;padding:22px 14px}
-.opt{display:block;width:100%;text-align:left;margin:7px 0;border-radius:12px;padding:12px}
-.opt.right{border-color:var(--g);background:#052e16}.opt.wrong{border-color:#f87171;background:#450a0a}
-input{width:100%;padding:12px;border-radius:12px;border:1px solid var(--line);background:#0f172a;color:#fff;font:inherit}
-.src{display:flex;flex-wrap:wrap;gap:7px}
-.hide{display:none!important}
+.node{border:2px solid;border-radius:12px;padding:9px 10px;font-weight:700;background:#0f172a}
+.arr{color:var(--mut);font-size:1.1rem}
+.iconcard{text-align:center;padding:14px 8px}.iconcard svg{width:54px;height:54px}
+.iconcard .desc,.elcard .desc{font-size:.8rem;margin:5px 0 4px}
+.elcard{text-align:center;padding:14px 8px}.elcard svg{width:72px;height:72px}
+.quad{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.quad>div{border-radius:14px;padding:18px 10px;text-align:center;background:#0f172a;border:1px solid var(--line)}
+.quad .desc{font-size:.82rem;margin:5px 0 0}
+.tanrow{display:grid;grid-template-columns:1fr auto 1fr;gap:8px;align-items:center;margin:10px 0;text-align:center}
+.qcard{font-size:1.12rem;font-weight:750;text-align:center;margin:14px 0 6px}
+.src{color:var(--mut);font-size:.8rem;margin-top:30px;text-align:center}
 </style></head><body>
-<header><h1>Śarīra Traya<br><span>three bodies</span></h1><div class="sub">Taittirīya · Māṇḍūkya · Tattvabodha · Vedāntasāra · Vivekacūḍāmaṇi</div></header>
+<header><h1>Śarīra Traya<br><span>three bodies</span></h1></header>
 <nav id="nav"></nav><main>
 
-<section id="overview"><h2>Soul · vessel <i>ātman</i></h2><div class="desc">We are the soul, not just the body. The body is a vessel, illumined by Ātman.</div><div><span class="srctag">Tattvabodha · Vivekacūḍāmaṇi</span></div>
+<section id="overview"><h2>Soul · vessel <i>ātman</i></h2>
+<div class="desc">We are the soul, not just the body. The body is a vessel.</div>
 <div class="card">
-<svg viewBox="0 0 340 300" role="img" aria-label="Atman centre, three rings">
-<circle cx="170" cy="145" r="132" fill="none" stroke="#22c55e" stroke-width="22" opacity=".75"/>
-<circle cx="170" cy="145" r="98" fill="none" stroke="#38bdf8" stroke-width="22" opacity=".8"/>
-<circle cx="170" cy="145" r="64" fill="none" stroke="#c084fc" stroke-width="22" opacity=".85"/>
-<circle cx="170" cy="145" r="38" fill="#f59e0b"/>
-<text x="170" y="140" text-anchor="middle" font-weight="800" fill="#111827">ĀTMAN</text>
-<text x="170" y="158" text-anchor="middle" font-size="11" fill="#111827">sākṣī · witness</text>
+<svg viewBox="0 0 340 290" role="img" aria-label="Atman with gross, subtle and causal bodies">
+<circle cx="170" cy="142" r="128" fill="none" stroke="#22c55e" stroke-width="22" opacity=".75"/>
+<circle cx="170" cy="142" r="95" fill="none" stroke="#38bdf8" stroke-width="22" opacity=".8"/>
+<circle cx="170" cy="142" r="62" fill="none" stroke="#c084fc" stroke-width="22" opacity=".85"/>
+<circle cx="170" cy="142" r="37" fill="#f59e0b"/>
+<text x="170" y="148" text-anchor="middle" font-weight="800" fill="#111827">ĀTMAN</text>
 <text x="170" y="24" text-anchor="middle" font-weight="700">sthūla · gross</text>
-<text x="170" y="58" text-anchor="middle" font-weight="700">sūkṣma · subtle</text>
-<text x="170" y="92" text-anchor="middle" font-weight="700">kāraṇa · causal</text>
+<text x="170" y="57" text-anchor="middle" font-weight="700">sūkṣma · subtle</text>
+<text x="170" y="90" text-anchor="middle" font-weight="700">kāraṇa · causal</text>
 </svg>
-<div style="text-align:center"><span class="cross">body</span><span class="cross">mind</span><span class="cross">intellect</span></div>
-<div class="cap" style="text-align:center">seen ≠ seer · body = vessel · soul = ātman</div><div class="fix" style="text-align:center">class: soul in vessel · text: Ātman witness, not contained</div></div></section>
+<div class="cap">body = vessel · soul = ātman</div>
+<div class="fix">class: soul in vessel · text: ātman is not contained in the body</div>
+</div></section>
 
-<section id="bodies"><h2>Three bodies <i>śarīra-traya</i></h2><div class="desc">Three coverings of Ātman: gross physical, subtle unseen, causal seed.</div><div><span class="srctag">Tattvabodha</span></div><div class="grid g3" id="bodyCards"></div></section>
-
-<section id="gross"><h2>Gross body <i>sthūla-śarīra</i></h2><div class="desc">Physical vessel, made of five elements. Important because of the soul.</div><div><span class="srctag">Tattvabodha</span></div>
-<div class="card" style="text-align:center"><svg viewBox="0 0 100 100" style="width:96px"><rect x="25" y="14" width="50" height="72" rx="12" fill="#22c55e"/></svg>
-<div class="flow"><span class="chip">earth</span><span class="chip">water</span><span class="chip">fire · roop + heat</span><span class="chip">air · vāyu</span><span class="chip">ether · medium of words</span></div>
-<div class="desc" style="margin-top:10px">Five parts below, each including the others.</div><div class="fix">class: fire roop+heat · ether medium of words<br>text: rūpa quality · śabda quality</div></div></section>
-
-<section id="elements"><h2>Five elements <i>pañca-mahābhūta</i></h2><div class="desc">Five great elements form the gross world. Each includes the others, three ways.</div><div><span class="srctag">Taittirīya 2.1.1 · Vedāntasāra 99–103</span></div>
+<section id="bodies"><h2>Three bodies</h2>
+<div class="desc">Gross is physical, subtle is unseen, causal is the seed.</div>
 <div class="grid g3">
-<div class="card" style="border-top:5px solid var(--ak)"><div class="big">A · origin</div><div class="cap">Taittirīya 2.1.1</div><div>ākāśa → vāyu → agni → jala → pṛthvī</div></div>
-<div class="card" style="border-top:5px solid var(--ag)"><div class="big">B · qualities</div><div class="cap">Vedāntasāra 103</div><div>1 → 2 → 3 → 4 → 5</div></div>
-<div class="card" style="border-top:5px solid var(--pr)"><div class="big">C · mixing</div><div class="cap">Vedāntasāra 99–102</div><div>½ own + ⅛ × 4</div></div>
-</div>
+<div class="card" style="border-top:6px solid var(--g);text-align:center">
+<svg viewBox="0 0 100 100" style="width:82px"><rect x="25" y="16" width="50" height="68" rx="11" fill="#22c55e"/></svg>
+<div class="big">sthūla-śarīra</div><div class="cap">gross body</div>
+<div class="desc">Physical body, seen directly.</div></div>
+<div class="card" style="border-top:6px solid var(--s);text-align:center">
+<svg viewBox="0 0 100 100" style="width:82px"><circle cx="50" cy="50" r="32" fill="none" stroke="#38bdf8" stroke-width="9"/><circle cx="50" cy="50" r="12" fill="#38bdf8"/></svg>
+<div class="big">sūkṣma-śarīra</div><div class="cap">subtle body</div>
+<div class="desc">Mind and intelligence, which we cannot see.</div></div>
+<div class="card" style="border-top:6px solid var(--c);text-align:center">
+<svg viewBox="0 0 100 100" style="width:82px"><ellipse cx="50" cy="56" rx="30" ry="22" fill="#c084fc"/></svg>
+<div class="big">kāraṇa-śarīra</div><div class="cap">causal body</div>
+<div class="desc">Storehouse of saṃskāra, the seed of birth.</div></div>
+</div></section>
 
-<div class="card"><div class="big">A · origin ⇄ dissolution</div><div class="cap">tap step</div>
-<div class="chain" id="originChain"></div><div class="detail" id="originDetail"></div>
-<div style="text-align:center"><button id="originPrev">← dissolution</button> <button id="originNext">creation →</button></div></div>
+<section id="gross"><h2>Gross body <i>sthūla-śarīra</i></h2>
+<div class="desc">The physical vessel. It has importance because of the soul.</div>
+<div class="card" style="text-align:center">
+<svg viewBox="0 0 100 100" style="width:92px"><rect x="25" y="12" width="50" height="76" rx="12" fill="#22c55e"/></svg>
+<div class="desc">Made of five parts — the five elements.</div>
+<div class="flow"><span class="chip">earth</span><span class="chip">water</span><span class="chip">fire · roop + heat</span><span class="chip">air · vāyu</span><span class="chip">ether · sky · medium of words</span></div>
+</div></section>
 
-<div class="card"><div class="big">B · qualities accumulate</div><div class="step" id="stair"></div><div class="detail" id="stairDetail"></div></div>
+<section id="elements"><h2>Five elements <i>pañca-mahābhūta</i></h2>
+<div class="desc">The five parts the gross body is made of.</div>
+<div class="grid g5">
+<div class="card elcard" style="border-top:5px solid #a3e635">
+<svg viewBox="0 0 100 100"><rect x="16" y="34" width="68" height="42" rx="8" fill="#a3e635"/><path d="M16 52 H84" stroke="#365314" stroke-width="5"/></svg>
+<div class="big">earth</div><div class="cap">pṛthvī</div><div class="desc">Solid, supporting.</div></div>
+<div class="card elcard" style="border-top:5px solid #60a5fa">
+<svg viewBox="0 0 100 100"><path d="M50 8 C64 34 80 48 80 66 a30 30 0 1 1-60 0 C20 48 36 34 50 8Z" fill="#60a5fa"/></svg>
+<div class="big">water</div><div class="cap">jala</div><div class="desc">Fluid, holding together.</div></div>
+<div class="card elcard" style="border-top:5px solid #fb923c">
+<svg viewBox="0 0 100 100"><path d="M50 8 C66 34 82 44 76 68 a27 27 0 1 1-52 0 C18 44 38 34 50 8Z" fill="#fb923c"/></svg>
+<div class="big">fire</div><div class="cap">agni</div><div class="desc">Roop (rūpa = form) + heat.</div></div>
+<div class="card elcard" style="border-top:5px solid #2dd4bf">
+<svg viewBox="0 0 100 100"><path d="M14 38 H66 a14 14 0 1 0-14-14 M14 60 H80 a12 12 0 1 1-12 12" stroke="#2dd4bf" stroke-width="7" fill="none" stroke-linecap="round"/></svg>
+<div class="big">air</div><div class="cap">vāyu</div><div class="desc">Movement.</div></div>
+<div class="card elcard" style="border-top:5px solid #a78bfa">
+<svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="34" fill="none" stroke="#a78bfa" stroke-width="7" stroke-dasharray="10 8"/></svg>
+<div class="big">ether · sky</div><div class="cap">ākāśa</div><div class="desc">Medium of words (sound).</div></div>
+</div></section>
 
-<div class="card"><div class="big">C · every gross element = all five</div>
-<div class="toggle"><button data-view="waffle" class="on">Waffle</button><button data-view="matrix">Matrix</button><button data-view="bars">Bars</button></div>
-<div id="waffleView" class="waffles"></div><div id="matrixView" class="hide"></div><div id="barsView" class="hide"></div>
-<div class="detail" id="mixDetail">gross agni ⊃ ⅛ vāyu</div>
-<div id="elLegend" style="text-align:center"></div></div>
+<section id="subtle"><h2>Subtle body <i>sūkṣma-śarīra</i></h2>
+<div class="desc">Unseen instruments of knowing, acting and thinking — working through the gross body.</div>
+<div class="card" style="text-align:center">
+<div class="big" style="color:var(--s)">sūkṣma · subtle</div>
+<div class="flow" style="margin-top:14px">
+<span class="node" style="border-color:#a78bfa">5 tanmātras</span><span class="arr">+</span>
+<span class="node" style="border-color:var(--s)">5 + 5 senses</span><span class="arr">+</span>
+<span class="node" style="border-color:var(--a)">4 antaḥkaraṇa</span>
+</div></div></section>
 
-<div class="card"><div class="big">Pañcīkaraṇa · agni example</div>
-<div class="toggle"><button data-pstep="0" class="on">1 · halve</button><button data-pstep="1">2 · quarter</button><button data-pstep="2">3 · redistribute</button></div>
-<div id="panchBox"></div><div class="detail" id="panchDetail"></div></div>
+<section id="tanmatra"><h2>Tanmātras</h2>
+<div class="desc">Subtle sense-essences, before the gross elements form.</div>
+<div class="card">
+<div class="tanrow"><span class="chip">words · śabda</span><span class="arr">→</span><span class="chip">ear hears</span></div>
+<div class="tanrow"><span class="chip">touch · sparśa</span><span class="arr">→</span><span class="chip">skin feels</span></div>
+<div class="tanrow"><span class="chip">roop · rūpa = form</span><span class="arr">→</span><span class="chip">eye sees</span></div>
+<div class="tanrow"><span class="chip">raas · rasa = taste</span><span class="arr">→</span><span class="chip">tongue tastes</span></div>
+<div class="tanrow"><span class="chip">smell · gandha</span><span class="arr">→</span><span class="chip">nose smells</span></div>
+</div></section>
 
-<div class="card"><div class="big">Guṇa → products</div><div class="cap">Tattvabodha · tap cell</div>
-<div class="guna" id="gunaGrid"></div><div class="detail" id="gunaDetail"></div></div>
+<section id="jnana"><h2>Knowledge-acquiring senses <i>jñānendriya</i></h2>
+<div class="desc">Five senses that take in knowledge of the world.</div>
+<div class="fix">class: eyes under working, mouth here · text: eyes here, tongue = taste</div>
+<div class="grid g5">
+<div class="card iconcard" style="border-top:5px solid #a78bfa"><svg viewBox="0 0 72 72"><path d="M34 12 a20 20 0 1 1-18 30 a13 13 0 1 0 20-8" stroke="#a78bfa" stroke-width="6" fill="none" stroke-linecap="round"/></svg><div class="big">ears</div><div class="desc">Hear words / sound.</div></div>
+<div class="card iconcard" style="border-top:5px solid #2dd4bf"><svg viewBox="0 0 72 72"><path d="M12 30 q12-14 24 0 t24 0 M12 48 q12-14 24 0 t24 0" stroke="#2dd4bf" stroke-width="6" fill="none" stroke-linecap="round"/></svg><div class="big">skin</div><div class="desc">Feels touch.</div></div>
+<div class="card iconcard" style="border-top:5px solid #fb923c"><svg viewBox="0 0 72 72"><path d="M6 36 Q36 8 66 36 Q36 64 6 36Z" fill="none" stroke="#fb923c" stroke-width="5"/><circle cx="36" cy="36" r="10" fill="#fb923c"/></svg><div class="big">eyes</div><div class="desc">See roop / form.</div></div>
+<div class="card iconcard" style="border-top:5px solid #60a5fa"><svg viewBox="0 0 72 72"><path d="M22 12 v28 a14 18 0 0 0 28 0 V12" fill="#60a5fa" opacity=".9"/></svg><div class="big">tongue</div><div class="desc">Tastes raas / rasa.</div></div>
+<div class="card iconcard" style="border-top:5px solid #a3e635"><svg viewBox="0 0 72 72"><path d="M42 8 L30 50 a10 10 0 0 0 18 6" stroke="#a3e635" stroke-width="6" fill="none" stroke-linecap="round"/></svg><div class="big">nose</div><div class="desc">Smells smell.</div></div>
+</div></section>
 
-<div class="card"><div class="toggle" id="elChips"></div><div id="elCard"></div>
-<div style="text-align:center;margin-top:10px"><button id="elPrev">←</button> <button id="elNext">→</button></div></div>
+<section id="karma"><h2>Working senses <i>karmendriya</i></h2>
+<div class="desc">Five senses that act in the world.</div>
+<div class="fix">class: evacuation/reproduction as one · text: two separate, voice here</div>
+<div class="grid g5">
+<div class="card iconcard" style="border-top:5px solid #2dd4bf"><svg viewBox="0 0 72 72"><circle cx="36" cy="44" r="15" fill="#2dd4bf"/><path d="M24 32 V14 M36 30 V10 M48 32 V14" stroke="#2dd4bf" stroke-width="7" stroke-linecap="round"/></svg><div class="big">hand</div><div class="desc">Grasps, gives, takes.</div></div>
+<div class="card iconcard" style="border-top:5px solid #fb923c"><svg viewBox="0 0 72 72"><path d="M24 8 v36 l30 10 a8 8 0 0 1-4 14 H20 a10 10 0 0 1-10-10 V16Z" fill="#fb923c"/></svg><div class="big">feet</div><div class="desc">Walk, move about.</div></div>
+<div class="card iconcard" style="border-top:5px solid #a78bfa"><svg viewBox="0 0 72 72"><path d="M12 14 h48 v30 H34 L18 60 V44 h-6Z" fill="#a78bfa"/></svg><div class="big">voice</div><div class="desc">Speaks words.</div></div>
+<div class="card iconcard" style="border-top:5px solid #a3e635"><svg viewBox="0 0 72 72"><path d="M36 8 v32 M20 28 l16 16 16-16" stroke="#a3e635" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M14 62 h44" stroke="#a3e635" stroke-width="6" stroke-linecap="round"/></svg><div class="big">evacuation</div><div class="desc">Throws out waste.</div></div>
+<div class="card iconcard" style="border-top:5px solid #60a5fa"><svg viewBox="0 0 72 72"><circle cx="36" cy="28" r="15" fill="none" stroke="#60a5fa" stroke-width="6"/><path d="M36 43 v20 M24 54 h24" stroke="#60a5fa" stroke-width="6" stroke-linecap="round"/></svg><div class="big">reproduction</div><div class="desc">Generation.</div></div>
+</div></section>
 
-<div class="card" style="text-align:center"><div class="big">Fire ⊃ vāyu?</div>
-<div class="flow" style="margin-top:12px"><span class="chip">A · vāyor agniḥ</span><span class="arr">·</span><span class="chip">B · sparśa felt</span><span class="arr">·</span><span class="chip">C · ⅛ vāyu inside</span></div>
-<div class="cap">subtle agni = unmixed</div></div>
-</section>
-
-<section id="subtle"><h2>Subtle body <i>sūkṣma-śarīra</i></h2><div class="desc">Unseen body of mind and intelligence; cannot be seen directly.</div><div><span class="srctag">Vedāntasāra 61–76</span></div>
-<div class="card" style="text-align:center"><div class="big" style="color:var(--s)">sūkṣma · subtle</div>
-<div class="flow" style="margin-top:14px"><span class="node" style="border-color:var(--ak)">5 tanmātras</span><span class="arr">+</span><span class="node" style="border-color:var(--s)">5 + 5 senses</span><span class="arr">+</span><span class="node" style="border-color:var(--a)">4 antaḥkaraṇa</span></div>
-<div class="desc" style="margin-top:12px">Parts covered so far. More parts not covered yet.</div></div></section>
-
-<section id="tanmatra"><h2>Sense-essences <i>tanmātras</i></h2><div class="desc">Subtle essences behind the senses, before gross elements form.</div><div><span class="srctag">Vedāntasāra 57–59</span></div><div class="card"><div id="tanBox"></div></div></section>
-
-<section id="jnana"><h2>Knowledge senses <i>jñānendriyas</i></h2><div class="desc">Knowledge senses receive sound, touch, form, taste and smell.</div><div><span class="srctag">Vedāntasāra 63–64</span></div><div class="fix">class listed eyes under working, mouth here · text: eyes = knowledge, tongue = rasa</div><div class="grid g5" id="jnanaGrid"></div></section>
-<section id="karma"><h2>Working senses <i>karmendriyas</i></h2><div class="desc">Working senses speak, grasp, move, generate and excrete.</div><div><span class="srctag">Vedāntasāra 75–76</span></div><div class="fix">class merged evacuation/reproduction · text: pāyu ≠ upastha, voice = vāk here</div><div class="grid g5" id="karmaGrid"></div></section>
-
-<section id="antah"><h2>Inner instrument <i>antaḥkaraṇa</i></h2><div class="desc">One inner instrument, four functions: doubt, decide, remember, claim “I”.</div><div><span class="srctag">Tattvabodha · Vedāntasāra 65–70</span></div>
+<section id="antah"><h2>Antaḥkaraṇa</h2>
+<div class="desc">The inner instrument — one, with four functions.</div>
 <div class="quad">
-<div><div class="dev">मनस्</div><div class="big">manas</div><div class="desc">Doubts, desires, weighs options.</div></div>
-<div><div class="dev">बुद्धि</div><div class="big">buddhi</div><div class="desc">Discerns, decides, knows.</div></div>
-<div><div class="dev">चित्त</div><div class="big">citta</div><div class="desc">Stores, recalls past impressions.</div></div>
-<div><div class="dev">अहंकार</div><div class="big">ahaṃkāra</div><div class="desc">False ego; claims “I, mine, doer”.</div></div></div>
-</section>
+<div><div class="big">manas</div><div class="cap">mind</div><div class="desc">Doubts, desires, weighs.</div></div>
+<div><div class="big">buddhi</div><div class="cap">intelligence</div><div class="desc">Discerns, decides.</div></div>
+<div><div class="big">citta</div><div class="cap">memory</div><div class="desc">Stores and recalls impressions.</div></div>
+<div><div class="big">ahaṃkāra</div><div class="cap">false ego</div><div class="desc">Claims “I, mine, doer”.</div></div>
+</div></section>
 
-<section id="karana"><h2>Kāraṇa śarīra <i>कारण शरीर</i></h2><div class="desc">Causal body; storehouse of saṃskāra, seed of birth.</div><div><span class="srctag">Tattvabodha</span></div>
-<div class="card" style="text-align:center"><svg viewBox="0 0 120 90"><ellipse cx="60" cy="68" rx="18" ry="12" fill="#c084fc"/><path d="M60 58 C60 38 48 34 38 24 M60 58 C60 34 74 32 84 18" stroke="#22c55e" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="36" cy="22" r="9" fill="#22c55e"/><circle cx="86" cy="16" r="9" fill="#22c55e"/></svg>
-<div class="big">seed → sprout</div><div class="desc">Saṃskāra stored here sprouts as birth and experience.</div>
-<div class="fix">class: storehouse of saṃskāra · text: avidyā, seed of both bodies</div><div class="qcard">Why have you taken birth?</div></div></section>
-<div class="cap" style="margin-top:26px">Sources: Taittirīya · Māṇḍūkya · Tattvabodha · Vedāntasāra · Vivekacūḍāmaṇi · detail → notes.md</div>
+<section id="karana"><h2>Kāraṇa-śarīra</h2>
+<div class="desc">Causal body — storehouse of saṃskāra (stored impressions).</div>
+<div class="card" style="text-align:center">
+<svg viewBox="0 0 160 80" style="width:220px"><ellipse cx="42" cy="52" rx="30" ry="20" fill="#c084fc"/><path d="M78 52 H118" stroke="#94a3b8" stroke-width="5" stroke-linecap="round"/><path d="M106 38 L122 52 L106 66" stroke="#94a3b8" stroke-width="5" fill="none" stroke-linecap="round"/></svg>
+<div class="flow"><span class="chip">saṃskāra stored</span><span class="arr">→</span><span class="chip">birth + experience</span></div>
+<div class="fix">class: storehouse of saṃskāra · text: avidyā, seed of both other bodies</div>
+<div class="qcard">Why have you taken birth?</div>
+<div class="desc" style="margin:auto">Avidyā in the kāraṇa body, with saṃskāra stored, sprouts again as birth.</div>
+</div></section>
+
+<div class="src">Sources: Taittirīya · Māṇḍūkya · Tattvabodha · Vedāntasāra · Vivekacūḍāmaṇi · detail → notes.md</div>
 </main>
 <script>
-const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const NAV=[["overview","Soul"],["bodies","Bodies"],["gross","Gross"],["elements","Elements"],["subtle","Subtle"],["tanmatra","Tanmātra"],["jnana","Knowledge"],["karma","Working"],["antah","Antaḥkaraṇa"],["karana","Kāraṇa"]];
-$("#nav").innerHTML=NAV.map(n=>`<a href="#${n[0]}" data-id="${n[0]}">${n[1]}</a>`).join("");
-new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)$$("#nav a").forEach(a=>a.classList.toggle("on",a.dataset.id===e.target.id))}),{rootMargin:"-40% 0px -55%"}).observe;
-NAV.forEach(n=>{const el=document.getElementById(n[0]);new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)$$("#nav a").forEach(a=>a.classList.toggle("on",a.dataset.id===n[0]))}),{rootMargin:"-40% 0px -55%"}).observe(el)});
-
-const BODIES=[
-{n:"sthūla",en:"gross",d:"Physical vessel of five gross elements; born, grows, decays, dies.",c:"var(--g)",shape:'<rect x="25" y="18" width="50" height="64" rx="10" fill="#22c55e"/>',rows:[["made","5 gross elements"],["class","physical · vessel"],["seen","yes"]]},
-{n:"sūkṣma",en:"subtle",d:"Unseen body of mind, intelligence and senses.",c:"var(--s)",shape:'<circle cx="50" cy="50" r="32" fill="none" stroke="#38bdf8" stroke-width="9"/><circle cx="50" cy="50" r="12" fill="#38bdf8"/>',rows:[["made","subtle elements"],["class","mind · intelligence"],["seen","no · unseen"]]},
-{n:"kāraṇa",en:"causal",d:"Seed body; storehouse of saṃskāra, cause of other bodies.",c:"var(--c)",shape:'<ellipse cx="50" cy="55" rx="30" ry="22" fill="#c084fc"/><path d="M50 38 C50 24 62 20 72 12" stroke="#c084fc" stroke-width="6" fill="none" stroke-linecap="round"/>',rows:[["made","avidyā · seed"],["class","storehouse of saṃskāra"],["seen","no · seed"]]}];
-$("#bodyCards").innerHTML=BODIES.map(b=>`<div class="card" style="border-top:6px solid ${b.c}"><svg viewBox="0 0 100 100" style="width:86px">${b.shape}</svg><div class="big" style="text-align:center">${b.n} <span style="color:var(--mut);font-size:.9rem">${b.en}</span></div><div class="desc" style="text-align:center">${b.d}</div>${b.rows.map(r=>`<div class="row"><b>${r[0]}</b><span>${r[1]}</span></div>`).join("")}</div>`).join("");
-
-
-const EL=[
-{id:"ak",d:"Room for all; medium of words and sound.",n:"ākāśa",en:"space",dev:"आकाश",c:"#a78bfa",tan:"śabda · sound",jn:"śrotra · ear",ka:"vāk · speech",body:"room · cavities",world:"sky · medium of words",glyph:'<circle cx="50" cy="50" r="34" fill="none" stroke="#a78bfa" stroke-width="7" stroke-dasharray="10 8"/>'},
-{id:"va",d:"Movement itself; breath and motion in body.",n:"vāyu",en:"air",dev:"वायु",c:"#2dd4bf",tan:"sparśa · touch",jn:"tvak · skin",ka:"pāṇi · hands",body:"movement",world:"wind",glyph:'<path d="M14 38 H66 a14 14 0 1 0-14-14 M14 58 H80 a12 12 0 1 1-12 12" stroke="#2dd4bf" stroke-width="7" fill="none" stroke-linecap="round"/>'},
-{id:"ag",d:"Form and heat; light, digestion, transformation.",n:"agni",en:"fire",dev:"अग्नि",c:"#fb923c",tan:"rūpa · form",jn:"cakṣu · eye",ka:"pāda · feet",body:"heat · hunger",world:"sun · flame",glyph:'<path d="M50 8 C66 34 82 44 76 68 a27 27 0 1 1-52 0 C18 44 38 34 50 8Z" fill="#fb923c"/>'},
-{id:"ja",d:"Fluid cohesion; taste, blood and fluids.",n:"jala",en:"water",dev:"जल",c:"#60a5fa",tan:"rasa · taste",jn:"rasanā · tongue",ka:"upastha · generation",body:"fluidity",world:"rain · rivers",glyph:'<path d="M50 8 C64 34 80 48 80 66 a30 30 0 1 1-60 0 C20 48 36 34 50 8Z" fill="#60a5fa"/>'},
-{id:"pr",d:"Solid support; smell, bone, muscle, food.",n:"pṛthvī",en:"earth",dev:"पृथ्वी",c:"#a3e635",tan:"gandha · smell",jn:"ghrāṇa · nose",ka:"pāyu · excretion",body:"solidity",world:"land · food",glyph:'<rect x="16" y="34" width="68" height="42" rx="8" fill="#a3e635"/><path d="M16 52 H84" stroke="#365314" stroke-width="5"/>'}];
-const Q=["śabda","sparśa","rūpa","rasa","gandha"];
-$("#elLegend").innerHTML=EL.map(e=>`<span class="chip"><span class="dot" style="background:${e.c}"></span>${e.n}</span>`).join("");
-
-let oi=5;const ORIGIN=[{n:"Ātman",c:"#f59e0b"},...EL];
-function origin(){$("#originChain").innerHTML=ORIGIN.map((e,i)=>`${i?'<span class="arr">→</span>':''}<span class="node ${i>oi?'dim':''}" data-i="${i}" style="border-color:${e.c};color:${e.c}">${e.n}</span>`).join("");
-$$("#originChain .node").forEach(el=>el.onclick=()=>{oi=+el.dataset.i;origin()});
-$("#originDetail").textContent=oi===0?"Ātman":EL[oi-1].n+" · "+EL[oi-1].tan;}
-$("#originNext").onclick=()=>{oi=Math.min(5,oi+1);origin()};$("#originPrev").onclick=()=>{oi=Math.max(0,oi-1);origin()};origin();
-
-function stair(sel){$("#stair").innerHTML=EL.map((e,i)=>`<div class="stair" data-i="${i}" style="background:${e.c};min-height:${86+i*34}px;opacity:${sel===undefined||sel===i?1:.45}">${e.n}<br>${i+1}${Q.slice(0,i+1).map((q,j)=>`<span class="qchip ${j===i?'new':''}">${q}</span>`).join("")}</div>`).join("");
-$$("#stair .stair").forEach(el=>el.onclick=()=>stair(+el.dataset.i));
-$("#stairDetail").textContent=sel===undefined?"tap step":EL[sel].n+" = "+(sel+1)+" qualities";}
-stair(2);
-
-function mixMsg(g,s){$("#mixDetail").textContent=`gross ${EL[g].n} ⊃ ${g===s?"½":"⅛"} ${EL[s].n}`;}
-$("#waffleView").innerHTML=EL.map((e,g)=>`<div class="waffle"><b style="color:${e.c}">${e.n}</b><div class="squares">${[g,g,g,g,...EL.map((_,s)=>s).filter(s=>s!==g)].map(s=>`<span class="sq" data-g="${g}" data-s="${s}" style="background:${EL[s].c}" title="${EL[s].n}"></span>`).join("")}</div>4 + 1×4</div>`).join("");
-$("#matrixView").innerHTML=`<table><tr><th>gross↓ subtle→</th>${EL.map(e=>`<th style="color:${e.c}">${e.n.slice(0,4)}</th>`).join("")}</tr>${EL.map((e,g)=>`<tr><th style="color:${e.c}">${e.n}</th>${EL.map((_,s)=>`<td data-g="${g}" data-s="${s}" class="${g===s?'diag':''}" style="background:${EL[s].c}${g===s?'55':'22'}">${g===s?"½":"⅛"}</td>`).join("")}</tr>`).join("")}</table>`;
-$("#barsView").innerHTML=EL.map((e,g)=>`<div class="bar"><b style="color:${e.c}">${e.n}</b><div class="track">${[g,...EL.map((_,s)=>s).filter(s=>s!==g)].map((s,i)=>`<span class="seg" data-g="${g}" data-s="${s}" style="background:${EL[s].c};width:${i?12.5:50}%"></span>`).join("")}</div></div>`).join("");
-$$("[data-g]").forEach(el=>el.onclick=()=>{mixMsg(+el.dataset.g,+el.dataset.s);$$("td.sel").forEach(t=>t.classList.remove("sel"));if(el.tagName==="TD")el.classList.add("sel")});
-$$("[data-view]").forEach(b=>b.onclick=()=>{$$("[data-view]").forEach(x=>x.classList.toggle("on",x===b));["waffle","matrix","bars"].forEach(v=>$("#"+v+"View").classList.toggle("hide",v!==b.dataset.view))});
-
-const PSTEP=[["½ agni kept","½ agni set aside"],["½ → ⅛+⅛+⅛+⅛","to other four"],["gross agni","½ + ⅛×4"]];
-function panch(i){const cols=i===0?[["#fb923c",50,"½ kept"],["#fb923c88",50,"½"]]:i===1?[["#fb923c",50,"½ kept"],["#a78bfa",12.5,"⅛"],["#2dd4bf",12.5,"⅛"],["#60a5fa",12.5,"⅛"],["#a3e635",12.5,"⅛"]]:[["#fb923c",50,"½ agni"],["#a78bfa",12.5,"⅛"],["#2dd4bf",12.5,"⅛"],["#60a5fa",12.5,"⅛"],["#a3e635",12.5,"⅛"]];
-$("#panchBox").innerHTML=`<div class="track" style="height:44px">${cols.map(c=>`<span style="background:${c[0]};width:${c[1]}%;display:flex;align-items:center;justify-content:center;color:#111827;font-weight:800;font-size:.78rem">${c[2]}</span>`).join("")}</div>`;
-$("#panchDetail").textContent=PSTEP[i].join(" · ");$$("[data-pstep]").forEach(b=>b.classList.toggle("on",+b.dataset.pstep===i));}
-$$("[data-pstep]").forEach(b=>b.onclick=()=>panch(+b.dataset.pstep));panch(2);
-
-const GUNA=[["sattva →","jñāna"],["rajas →","kriyā"],["tamas →","gross"]];
-$("#gunaGrid").innerHTML=`<div class="hd">element</div>${GUNA.map(g=>`<div class="hd">${g[0]}<br>${g[1]}</div>`).join("")}`+
-EL.map(e=>`<div class="el" style="color:${e.c}">${e.n}</div><div data-gd="${e.n} sattva → ${e.jn}">${e.jn.split(" ·")[0]}</div><div data-gd="${e.n} rajas → ${e.ka}">${e.ka.split(" ·")[0]}</div><div data-gd="${e.n} tamas → gross ${e.n}">gross ${e.n}</div>`).join("")+
-`<div class="el">all five</div><div data-gd="collective sattva → antaḥkaraṇa">antaḥkaraṇa</div><div data-gd="collective rajas: not covered yet">…</div><div data-gd="collective tamas → gross world">gross world</div>`;
-$$("[data-gd]").forEach(el=>el.onclick=()=>$("#gunaDetail").textContent=el.dataset.gd);
-$("#gunaDetail").textContent="tap cell";
-
-let ei=2;
-function elCard(){$("#elChips").innerHTML=EL.map((e,i)=>`<button data-e="${i}" class="${i===ei?'on':''}"><span class="dot" style="background:${e.c}"></span>${e.n}</button>`).join("");
-$$("#elChips button").forEach(b=>b.onclick=()=>{ei=+b.dataset.e;elCard()});
-const e=EL[ei];
-$("#elCard").innerHTML=`<div style="text-align:center"><svg viewBox="0 0 100 100" style="width:110px">${e.glyph}</svg><div class="dev">${e.dev}</div><div class="big" style="color:${e.c}">${e.n} · ${e.en}</div><div class="desc">${e.d}</div>
-<div class="squares" style="max-width:220px;margin:12px auto">${[ei,ei,ei,ei,...EL.map((_,s)=>s).filter(s=>s!==ei)].map(s=>`<span class="sq" style="background:${EL[s].c}"></span>`).join("")}</div>
-<span class="chip">${e.tan}</span><span class="chip">${ei+1} qualities</span><span class="chip">name = ½ predominates</span></div>
-<div class="row"><b>sense</b><span>${e.jn}</span></div><div class="row"><b>action</b><span>${e.ka}</span></div>
-<div class="row"><b>in body</b><span>${e.body}</span></div><div class="row"><b>in world</b><span>${e.world}</span></div>`;}
-$("#elPrev").onclick=()=>{ei=(ei+4)%5;elCard()};$("#elNext").onclick=()=>{ei=(ei+1)%5;elCard()};elCard();
-</script>
-<script>
-const ICONS={
-ear:'<path d="M34 12 a20 20 0 1 1-18 30 a13 13 0 1 0 20-8" stroke="COLOR" stroke-width="6" fill="none" stroke-linecap="round"/>',
-skin:'<path d="M12 34 q12-14 24 0 t24 0 M12 50 q12-14 24 0 t24 0" stroke="COLOR" stroke-width="6" fill="none" stroke-linecap="round"/>',
-eye:'<path d="M6 36 Q36 8 66 36 Q36 64 6 36Z" fill="none" stroke="COLOR" stroke-width="5"/><circle cx="36" cy="36" r="10" fill="COLOR"/>',
-tongue:'<path d="M22 12 v28 a14 18 0 0 0 28 0 V12" fill="COLOR" opacity=".85"/>',
-nose:'<path d="M40 8 L28 50 a10 10 0 0 0 18 6" stroke="COLOR" stroke-width="6" fill="none" stroke-linecap="round"/>',
-speech:'<path d="M12 16 h48 v30 H34 L18 60 V46 h-6Z" fill="COLOR"/>',
-hand:'<circle cx="36" cy="42" r="16" fill="COLOR"/><path d="M24 30 V14 M36 28 V10 M48 30 V14" stroke="COLOR" stroke-width="7" stroke-linecap="round"/>',
-foot:'<path d="M24 10 v34 l30 10 a8 8 0 0 1-4 14 H20 a10 10 0 0 1-10-10 V18Z" fill="COLOR" transform="scale(.92)"/>',
-gen:'<circle cx="36" cy="30" r="15" fill="none" stroke="COLOR" stroke-width="6"/><path d="M36 45 v18 M24 56 h24" stroke="COLOR" stroke-width="6" stroke-linecap="round"/>',
-exc:'<path d="M36 8 v34 M20 30 l16 16 16-16" stroke="COLOR" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M14 64 h44" stroke="COLOR" stroke-width="6" stroke-linecap="round"/>'};
-const JN=[["śrotra","hearing","ear","ear",0,"Receives sound."],["tvak","touch","skin","skin",1,"Receives touch."],["cakṣu","sight","eye","eye",2,"Receives form, colour."],["rasanā","taste","tongue","tongue",3,"Receives taste."],["ghrāṇa","smell","nose","nose",4,"Receives smell."]];
-const KA=[["vāk","speech","mouth","speech",0,"Speaks words."],["pāṇi","grasp","hands","hand",1,"Grasps, gives, takes."],["pāda","move","feet","foot",2,"Walks, moves about."],["upastha","generate","—","gen",3,"Generation, reproduction."],["pāyu","excrete","—","exc",4,"Evacuation of waste."]];
-function fac(el,data){$(el).innerHTML=data.map(d=>`<div class="card iconcard" style="border-top:5px solid ${EL[d[4]].c}"><svg viewBox="0 0 72 72">${ICONS[d[3]].replaceAll("COLOR",EL[d[4]].c)}</svg><div class="big">${d[0]}</div><div class="cap">${d[1]} · ${d[2]}</div><div class="desc">${d[5]}</div><span class="chip"><span class="dot" style="background:${EL[d[4]].c}"></span>${EL[d[4]].n}</span></div>`).join("")}
-fac("#jnanaGrid",JN);fac("#karmaGrid",KA);
-
-
-const TAND=["Essence of sound; heard by ear.","Essence of touch; felt by skin.","Essence of form; seen by eye.","Essence of taste; tasted by tongue.","Essence of smell; smelled by nose."];
-$("#tanBox").innerHTML=EL.map((e,i)=>`<div class="flow" style="justify-content:space-between;margin:9px 0 0"><span class="chip" style="border-color:${e.c}">${Q[i]}</span><span class="arr">→</span><b style="color:${e.c}">${e.n}</b><span class="arr">→</span><span class="chip">${JN[i][0]} · ${JN[i][1]}</span></div><div class="desc" style="margin:2px 4px 8px">${TAND[i]}</div>`).join("");
-
-
+const nav=document.getElementById("nav");
+nav.innerHTML=NAV.map(n=>`<a href="#${n[0]}" data-id="${n[0]}">${n[1]}</a>`).join("");
+NAV.forEach(n=>{new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)nav.querySelectorAll("a").forEach(a=>a.classList.toggle("on",a.dataset.id===n[0]))}),{rootMargin:"-40% 0px -55%"}).observe(document.getElementById(n[0]))});
 </script></body></html>
